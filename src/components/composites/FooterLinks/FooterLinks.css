@@ -1,0 +1,13 @@
+.footer-links{
+    max-width: var(--content-width);
+    padding: var(--space-2xl) var(--space-md);
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+@media(max-width: 768px){
+    .footer-links{
+        flex-direction: column;
+    }
+}

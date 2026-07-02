@@ -1,0 +1,17 @@
+.filterbar{
+    max-width: var(--content-width);
+    height: 60px;
+    margin: auto;
+    display: flex;
+    gap: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
+}
+
+.filterbar_open-btn{
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border-radius: var(--space-xs);
+    border: none;
+    padding: var(--space-sm) var(--space-md);
+    flex-shrink: 0;
+}

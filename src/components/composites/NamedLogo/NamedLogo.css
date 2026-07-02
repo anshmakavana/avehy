@@ -1,0 +1,8 @@
+.named-logo {
+  display: flex;
+}
+
+.named-logo_text {
+  font-size: var(--text-2xl);
+  font-weight: 600;
+}

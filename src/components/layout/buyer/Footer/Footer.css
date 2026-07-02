@@ -1,0 +1,4 @@
+.footer{
+    background-color: var(--color-white);
+    box-shadow: var(--shadow-ring-md);
+}

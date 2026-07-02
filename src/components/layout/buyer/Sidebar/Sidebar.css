@@ -1,0 +1,27 @@
+.sidebar{
+    height: 100vh;
+    width: 300px;
+    background-color: white;
+    box-shadow: var(--shadow-ring-md);
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translateX(-340px);
+    transition: transform .4s ease-in-out;
+    z-index: 100;
+}
+
+.sidebar.is-open{
+    transform: translateX(0);
+}
+
+.sidebar_close-btn{
+    display: flex;
+    background-color: white;
+    height: 40px;
+    width: 40px;
+    border: none;
+    position: absolute;
+    right: -40px;
+    top: 40px;
+}

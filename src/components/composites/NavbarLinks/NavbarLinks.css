@@ -1,0 +1,26 @@
+.navbar-links {
+  display: flex;
+  justify-content: space-evenly;
+  flex: 1 1 auto;
+}
+
+.navbar-links_item {
+  display: flex;
+}
+
+.navbar-links_item a {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-links_item a:hover,
+.navbar-links_item a.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none;
+  }
+}

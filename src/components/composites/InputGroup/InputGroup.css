@@ -1,0 +1,28 @@
+.input-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: var(--space-xs);
+}
+
+/* type text */
+.input-group_text {
+  width: 100%;
+  padding: var(--space-sm) 11px;
+  line-height: 1;
+  border: 1px solid rgba(43, 45, 66, 0.4);
+  border-radius: var(--radius-sm);
+  outline: none;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.input-group_text:focus {
+  box-shadow: inset var(--shadow-ring-md);
+}
+
+/* type checkbox */
+.input-group_checkbox {
+  height: 16px;
+  width: 16px;
+}

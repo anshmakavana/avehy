@@ -1,0 +1,22 @@
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.navbar-actions_item:last-child{
+  display: none;
+}
+
+.navbar-actions_item:last-child Button{
+  border: none;
+  background-color: transparent;
+}
+
+@media (max-width: 768px) {
+  .navbar-actions li:last-child {
+    display: flex;
+  }
+}

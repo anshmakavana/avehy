@@ -9,7 +9,7 @@
   transition: transform 0.4s ease-in-out;
   display: none;
   justify-content: center;
-  z-index: 55;
+  z-index: 100;
 }
 
 .dropdown.is-open {

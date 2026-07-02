@@ -2,13 +2,9 @@
 import { createPortal } from "react-dom";
 import "./Overlay.css";
 
-const Overlay = ({ isOpen, onClick, zIndex = 90 }) => {
+const Overlay = ({ isOpen, onClick }) => {
   return createPortal(
-    <div
-      className='overlay'
-      style={{zIndex}}
-      onClick={onClick}
-    />,
+    <div className={`overlay ${isOpen ? "is-open" : ""}`} onClick={onClick} />,
     document.body,
   );
 };

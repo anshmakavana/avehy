@@ -4,7 +4,7 @@ import cartIcon from "@/assets/icons/cart_icon.svg";
 import profileIcon from "@/assets/icons/profile_icon.svg";
 import menuIcon from "@/assets/icons/menu_icon.svg";
 import Button from "../../primitives/Button/Button";
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 
 const navbarActions = [
   {
@@ -30,12 +30,16 @@ const NavbarActions = ({
   <ul className="navbar-actions">
     {navbarActions.map((each) => (
       <li key={each.id} className="navbar-actions_item">
-        <Link to={each.path}>
+        <NavLink
+          to={each.path}
+          className={({ isActive }) => (isActive ? "active" : "")}
+          end={each.path === "/"}
+        >
           <img src={each.src} alt={each.alt} />
-        </Link>
+        </NavLink>
       </li>
     ))}
-    <li key="3" className="navbar-actions_item">
+    <li key="menu" className="navbar-actions_item">
       <Button onClick={openDropdown}>
         <img src={menuIcon} alt="menu icon" />
       </Button>

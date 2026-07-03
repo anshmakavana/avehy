@@ -11,12 +11,24 @@
 .navbar-links_item a {
   display: flex;
   align-items: center;
+  position: relative;
 }
 
-.navbar-links_item a:hover,
-.navbar-links_item a.active {
-  text-decoration: underline;
-  text-underline-offset: 4px;
+.navbar-links_item a::before {
+  content: "";
+  height: 2px;
+  width: 0px;
+  background-color: var(--color-primary);
+  border-radius: 4px 4px 0 0;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transition: width 0.2s ease-in-out;
+}
+
+.navbar-links_item a.active::before,
+.navbar-links_item a:hover::before {
+  width: 100%;
 }
 
 @media (max-width: 768px) {

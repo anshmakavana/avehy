@@ -4,9 +4,12 @@ import Button from "../../../primitives/Button/Button";
 import Image from "@/components/primitives/Image";
 import crossIcon from "@/assets/icons/cross_icon.svg";
 import useToggle from "@/hooks/shared/useToggle";
+import SidebarFilters from "../../../composites/SidebarFilters";
 
 const Sidebar = ({ isSidebarOpen, closeSidebar }) => (
   <div className={`sidebar ${isSidebarOpen ? "is-open" : ""}`}>
+    <SidebarFilters/>
+
     <Button className="sidebar_close-btn" onClick={closeSidebar}>
       <Image src={crossIcon} alt="cross icon" />
     </Button>

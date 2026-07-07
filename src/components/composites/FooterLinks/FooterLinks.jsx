@@ -4,7 +4,7 @@ import FooterLinksWrapper from "../FooterLinksWrapper";
 
 const footerData = [
   {
-    id: "creers",
+    id: "careers",
     label: "Careers",
     links: [{ id: 1, value: "Openings" }],
   },

@@ -4,11 +4,12 @@ import Button from "../../primitives/Button/Button";
 import Image from "@/components/primitives/Image";
 import useToggle from "@/hooks/shared/useToggle";
 import chevronIcon from "@/assets/icons/chevron_icon.svg";
+import { Link } from "react-router-dom";
 
 const FooterLinksWrapper = ({ columnData }) => {
   const { value: isOpen, toggle, setTrue: open, setFalse: close } = useToggle();
   return (
-    <div className="footer-links-wrapper">
+    <li className="footer-links-wrapper">
       <Button className="footer-links-wrapper_label" onClick={toggle}>
         {columnData.label}
         <Image src={chevronIcon} className={isOpen ? "rotate" : ""} />
@@ -17,11 +18,11 @@ const FooterLinksWrapper = ({ columnData }) => {
       <ul className={`footer-links-wrapper_links ${isOpen ? "is-open" : ""}`}>
         {columnData.links.map((link) => (
           <li key={link.id} className="footer-links-wrapper_links_link">
-            <a href="#">{link.value}</a>
+            <Link to={link.value}>{link.value}</Link>
           </li>
         ))}
       </ul>
-    </div>
+    </li>
   );
 };
 

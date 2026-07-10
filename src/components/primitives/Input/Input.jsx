@@ -1,11 +1,11 @@
 import "./Input.css";
 
-const Input = ({ type, placeholder='', className, ...props }) => (
+const Input = ({ type, placeholder='', className, ...rest }) => (
   <input
     type={type}
     placeholder={placeholder}
     className={className}
-    {...props}
+    {...rest}
   />
 );
 

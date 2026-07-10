@@ -8,6 +8,10 @@
     align-items: center;
 }
 
+.footer-legal a{
+    font-size: var(--text-sm);
+}
+
 .footer-legal a:hover{
     text-decoration: underline;
 }

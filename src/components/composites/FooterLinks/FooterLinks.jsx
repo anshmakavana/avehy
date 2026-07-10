@@ -42,9 +42,7 @@ const footerData = [
 const FooterLinks = () => (
   <ul className="footer-links">
     {footerData.map((column) => (
-      <li key={column.id}>
-        <FooterLinksWrapper columnData={column} />
-      </li>
+      <FooterLinksWrapper key={column.id} columnData={column} />
     ))}
   </ul>
 );

@@ -40,8 +40,9 @@
 
     --color-border: rgba(43, 45, 66, .2);
     
-    --color-accent: #4f4aed;
-    --color-accent-hover: #3a56d4;
+    --color-accent: #3B82F6;
+    /* --color-accent: #5E5061; */
+    /* --color-accent: #726278; */
 
     --color-primary: #2b2d42;
     --color-secondary: #edf6f9;
@@ -58,8 +59,11 @@
     --shadow-lg: 0 8px 24px rgba(0, 0, 0, .16);
 
     --shadow-ring-sm: 0 0 2px var(--color-border);
+    --shadow-ring-sm-bold: 0 0 2px rgba(43, 45, 66, .4);
     --shadow-ring-md: 0 0 4px var(--color-border);
+    --shadow-ring-md-bold: 0 0 4px rgba(43, 45, 66, .4);
     --shadow-ring-lg: 0 0 8px var(--color-border);
+    --shadow-ring-lg-bold: 0 0 8px rgba(43, 45, 66, .4);
 }
 
 @media(max-width: 768px) {

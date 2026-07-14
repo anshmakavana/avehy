@@ -1,0 +1,20 @@
+.filterbar-navigation-areas {
+  width: 100%;
+}
+
+.filterbar-navigation-areas_header {
+  display: flex;
+  align-items: center;
+  padding-bottom: var(--space-lg);
+}
+
+.filterbar-navigation-areas_header_back-btn {
+  padding: var(--space-xs);
+  background-color: transparent;
+  border: none;
+  transform: rotate(90deg);
+}
+
+.filterbar-navigation-areas_header_back-btn.is-hidden{
+  display: none;
+}

@@ -15,22 +15,31 @@
   border-radius: var(--space-sm);
   transition: background-color 0.2s ease-in-out;
 }
+
 .navbar-actions_item a:hover,
 .navbar-actions_item a.active {
   background-color: var(--color-tertiary);
 }
 
-.navbar-actions_item:last-child {
+.navbar-actions_menu-btn{
+  padding: var(--space-xs);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: transparent;
+  transition: border .2s ease-in-out;
+}
+
+.navbar-actions_item:last-child{
   display: none;
 }
 
-.navbar-actions_item:last-child Button {
-  border: none;
-  background-color: transparent;
-}
-
 @media (max-width: 768px) {
-  .navbar-actions li:last-child {
+  .navbar-actions_item:last-child {
     display: flex;
+    align-items: center;
+  }
+
+  .navbar-actions_menu-btn:hover {
+    border: 1px solid var(--color-primary);
   }
 }

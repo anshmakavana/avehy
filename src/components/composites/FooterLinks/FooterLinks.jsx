@@ -6,15 +6,21 @@ const footerData = [
   {
     id: "careers",
     label: "Careers",
-    links: [{ id: 1, value: "Openings" }],
+    links: [
+      { id: 1, value: "Our Culture" },
+      { id: 2, value: "Benefits & Perks" },
+      { id: 3, value: "Internship" },
+      { id: 4, value: "Openings" },
+    ],
   },
   {
     id: "business",
     label: "Business",
     links: [
       { id: 1, value: "Sell on Wannatie" },
-      { id: 2, value: "Grow Your Brand" },
-      { id: 3, value: "Become a Delivery Partner" },
+      { id: 2, value: "Delivery Partner" },
+      { id: 3, value: "Affiliate Program" },
+      { id: 4, value: "Professional Program" },
     ],
   },
   {

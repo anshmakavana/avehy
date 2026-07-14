@@ -1,5 +1,5 @@
 // Auth.jsx
-import NamedLogo from "@/components/composites/NamedLogo";
+import Logo from "@/components/composites/Logo";
 import AuthForm from "@/components/composites/AuthForm";
 import useAuth from "@/hooks/shared/useAuth";
 import "./Auth.css";
@@ -9,7 +9,7 @@ const Auth = () => {
 
   return (
     <div className="auth">
-      <NamedLogo />
+      <Logo className='named-logo-lg' alt='named-logo_dark'/>
 
       <AuthForm
         value={contact}

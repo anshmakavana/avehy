@@ -6,36 +6,14 @@ import Sidebar from "../Sidebar";
 import Dropdown from "../../../composites/Dropdown";
 import Overlay from "../../../composites/Overlay/Overlay";
 import { Outlet } from "react-router-dom";
-import useToggle from "@/hooks/shared/useToggle.js";
+import { useUi } from "../../../../context/UiContext";
 
 const BuyerLayout = () => {
-  const {
-    value: isSidebarOpen,
-    toggle: toggleSidebar,
-    setTrue: openSidebar,
-    setFalse: closeSidebar,
-  } = useToggle();
-
-  const {
-    value: isDropdownOpen,
-    toggle: toggleDropdown,
-    setTrue: openDropdown,
-    setFalse: closeDropdown,
-  } = useToggle();
-
-  const closeOverlay = () => {
-    if (isSidebarOpen) {
-    }
-  };
-
-  const closeAllPanels = () => {
-    closeSidebar();
-    closeDropdown();
-  };
+  const { isSidebarOpen, isDropdownOpen, closeAllPanels } = useUi();
 
   return (
     <div className="buyer-layout">
-      <Header openSidebar={openSidebar} openDropdown={openDropdown} />
+      <Header />
 
       <main className="buyer-layout_main">
         <Outlet />
@@ -43,9 +21,9 @@ const BuyerLayout = () => {
 
       <Footer />
 
-      <Dropdown isDropdownOpen={isDropdownOpen} closeDropdown={closeDropdown} />
+      <Dropdown />
 
-      <Sidebar isSidebarOpen={isSidebarOpen} closeSidebar={closeSidebar} />
+      <Sidebar />
 
       <Overlay
         isOpen={isSidebarOpen || isDropdownOpen}

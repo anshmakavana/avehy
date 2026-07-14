@@ -5,12 +5,12 @@ import NavbarLinks from "../NavbarLinks";
 import NavbarActions from "../NavbarActions";
 import Dropdown from "../Dropdown";
 
-const Navbar = ({ openDropdown }) => {
+const Navbar = () => {
   return (
     <div className="navbar">
-      <Logo className="logo-sm" />
+      <Logo className="logo-sm" alt='logo_dark' />
       <NavbarLinks />
-      <NavbarActions openDropdown={openDropdown} />
+      <NavbarActions/>
     </div>
   );
 };

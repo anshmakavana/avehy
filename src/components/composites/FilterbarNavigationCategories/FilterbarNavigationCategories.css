@@ -1,0 +1,29 @@
+.filterbar-navigation-categories {
+  max-width: var(--content-width);
+  width: 100%;
+  margin: auto;
+  background-color: transparent;
+}
+
+.filterbar-navigation-categories_title {
+  margin-bottom: var(--space-lg);
+}
+
+.filterbar-navigation-categories_list {
+  height: 600px;
+  columns: 5;
+  column-gap: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .filterbar-navigation-categories_list {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+  }
+}

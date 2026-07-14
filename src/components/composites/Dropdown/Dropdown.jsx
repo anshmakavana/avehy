@@ -4,33 +4,40 @@ import Button from "../../primitives/Button/Button";
 import Image from "@/components/primitives/Image";
 import crossIcon from "@/assets/icons/cross_icon.svg";
 import NavbarLinks from "../NavbarLinks";
+import FilterbarNavigationCategories from "../FilterbarNavigationCategories";
+import FilterbarNavigationAreas from "../FilterbarNavigationAreas";
 import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
+import { useUi } from "../../../context/UiContext";
 
-const Dropdown = ({ isDropdownOpen, closeDropdown }) => {
+const Dropdown = ({ children }) => {
+  const { activeDropdown, isDropdownOpen, setIsDropdownOpen } = useUi();
   const location = useLocation();
 
   useEffect(() => {
     if (isDropdownOpen) {
-      closeDropdown();
+      setIsDropdownOpen(false);
     }
   }, [location.pathname]);
 
-  useEffect(() => {
-    const handleResize = () => {
-      if (window.innerWidth > 768 && isDropdownOpen) {
-        closeDropdown();
-      }
-    };
+  // useEffect(() => {
+  //   const handleResize = () => {
+  //     setIsDropdownOpen(false);
+  //   };
 
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
-  }, [isDropdownOpen, closeDropdown]);
+  //   window.addEventListener("resize", handleResize);
+  //   return () => window.removeEventListener("resize", handleResize);
+  // }, [isDropdownOpen, setIsDropdownOpen]);
 
   return (
     <div className={`dropdown ${isDropdownOpen ? "is-open" : ""}`}>
-      <NavbarLinks />
-      <Button className="dropdown_close-btn" onClick={closeDropdown}>
+      {activeDropdown === "mobile-nav" && <NavbarLinks />}
+      {activeDropdown === "categories" && <FilterbarNavigationCategories />}
+      {activeDropdown === "areas" && <FilterbarNavigationAreas />}
+      <Button
+        className="dropdown_close-btn"
+        onClick={() => setIsDropdownOpen(false)}
+      >
         <Image src={crossIcon} alt="cross icon" />
       </Button>
     </div>

@@ -4,14 +4,11 @@ import Navbar from "../../../composites/Navbar";
 import Filterbar from "../../../composites/Filterbar";
 import useToggle from "@/hooks/shared/useToggle.js";
 
-const Header = ({ openSidebar, openDropdown }) => {
-
+const Header = () => {
   return (
     <div className="header">
-      <Navbar
-        openDropdown={openDropdown}
-      />
-      <Filterbar openSidebar={openSidebar} />
+      <Navbar/>
+      <Filterbar/>
     </div>
   );
 };

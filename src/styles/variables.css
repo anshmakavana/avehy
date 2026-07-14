@@ -4,7 +4,7 @@
     /* Layout */
     --navbar-height: 80px;
     --buffer-height: 60px;
-    --content-width: 1200px;
+    --content-width: 1024px;
 
     /* Spacing */
     --space-xs: 4px;
@@ -41,6 +41,7 @@
     --color-border: rgba(43, 45, 66, .2);
     
     --color-accent: #3B82F6;
+    --color-accent: #ff715b;
     /* --color-accent: #5E5061; */
     /* --color-accent: #726278; */
 

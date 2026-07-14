@@ -6,37 +6,6 @@ import SidebarFilterWrapper from "../SidebarFilterWrapper";
 
 const sidebarFilterData = [
   {
-    id: "areas",
-    label: "Shop by area",
-    value: [
-      { id: 1, value: "Bedroom" },
-      { id: 2, value: "Kitchen" },
-      { id: 3, value: "Office" },
-      { id: 4, value: "Garage" },
-      { id: 5, value: "Living Room" },
-      { id: 6, value: "Dining Room" },
-      { id: 7, value: "Balcony & Outdoor" },
-      { id: 8, value: "Kids Room" },
-      { id: 9, value: "Entryway" },
-      { id: 10, value: "Bar & Lounge" },
-      { id: 11, value: "Bathroom" },
-      { id: 12, value: "Guest Room" },
-      { id: 13, value: "Gaming Setup" },
-      { id: 14, value: "Store Room" },
-    ],
-  },
-  {
-    id: "categories",
-    label: "Shop by category",
-    value: [
-      { id: 1, value: "Bed" },
-      { id: 2, value: "Table" },
-      { id: 3, value: "Sofa" },
-      { id: 4, value: "Wardrobe" },
-      { id: 5, value: "Chair" },
-    ],
-  },
-  {
     id: "prices",
     label: "Set price range",
     value: [
@@ -80,19 +49,10 @@ const sidebarFilterData = [
       { id: 5, value: "Lxmi" },
     ],
   },
-  {
-    id: "discounts",
-    label: "Discount",
-    value: [
-      { id: 1, value: "0% - 24%" },
-      { id: 2, value: "25% - 49%" },
-      { id: 3, value: "50% - 74%" },
-    ],
-  },
 ];
 
 const SidebarFilter = () => {
-  const [openedFilterId, setOpenedFilterId] = useState("areas");
+  const [openedFilterId, setOpenedFilterId] = useState("prices");
   const [resetTrigger, setResetTrigger] = useState(0);
 
   const handleOnToggle = (id) => {

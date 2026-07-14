@@ -2,13 +2,12 @@
 import { Link } from "react-router-dom";
 import "./SidebarHeader.css";
 import Image from "@/components/primitives/Image";
-import wannatieLogo from "@/assets/others/logos/wannatie_v2_white.png";
+import Logo from "@/components/composites/Logo";
 
 const SidebarHeader = () => (
   <div className="sidebar-header">
-    <Link to="/auth">
-      <Image src={wannatieLogo} />
-      <p>annatie, sign in</p>
+    <Link to='/auth'>
+      <Logo className="named-logo-md" alt="named-logo_light" />, Sign in
     </Link>
   </div>
 );

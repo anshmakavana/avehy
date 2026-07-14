@@ -1,5 +1,5 @@
 // Verification.jsx
-import NamedLogo from "@/components/composites/NamedLogo";
+import Logo from "@/components/composites/Logo";
 import VerificationForm from "@/components/composites/VerificationForm";
 import useVerification from "@/hooks/shared/useVerification";
 import "./Verification.css";
@@ -9,7 +9,7 @@ const Verification = () => {
 
   return (
     <div className="verification">
-      <NamedLogo />
+      <Logo className='named-logo-lg' alt='named-logo_dark' />
 
       <VerificationForm
         value={otp}

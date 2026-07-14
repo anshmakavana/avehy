@@ -71,6 +71,9 @@ const SidebarFilterWrapper = ({
         )}
         <Image src={chevronIcon} className={isOpen ? "rotate" : ""} />
       </Button>
+      <div
+        className={`sidebar-filter-wrapper_list_buffer ${isOpen ? "is-open" : ""}`}
+      ></div>
       <ul className={`sidebar-filter-wrapper_list ${isOpen ? "is-open" : ""}`}>
         {sortedValues.map((each) => (
           <li key={each.id} className="sidebar-filter-wrapper_list_item">
@@ -84,6 +87,9 @@ const SidebarFilterWrapper = ({
           </li>
         ))}
       </ul>
+      <div
+        className={`sidebar-filter-wrapper_list_buffer ${isOpen ? "is-open" : ""}`}
+      ></div>
     </li>
   );
 };

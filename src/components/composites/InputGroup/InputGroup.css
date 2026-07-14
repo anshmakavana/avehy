@@ -14,6 +14,11 @@
   gap: var(--space-xs);
 }
 
+.input-group_text span{
+  font-weight: 500;
+  order: -1;
+}
+
 .input-group_text input {
   width: 100%;
   padding: var(--space-sm) 11px;
@@ -37,7 +42,6 @@
 }
 
 .input-group_checkbox span {
-  order: 2;
   color: rgba(43, 45, 66, .9);
 }
 
@@ -71,7 +75,7 @@
 }
 
 .input-group_checkbox input:checked + span{
-  color: red;
+  color: var(--color-primary);
 }
 
 .input-group_checkbox input:checked::before {

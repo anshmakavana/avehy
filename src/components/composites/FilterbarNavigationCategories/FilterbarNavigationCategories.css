@@ -1,6 +1,6 @@
 .filterbar-navigation-categories {
   max-width: var(--content-width);
-  width: 100%;
+  padding: 0 var(--space-md);
   margin: auto;
   background-color: transparent;
 }
@@ -11,7 +11,7 @@
 
 .filterbar-navigation-categories_list {
   height: 600px;
-  columns: 5;
+  columns: 4;
   column-gap: var(--space-md);
 }
 

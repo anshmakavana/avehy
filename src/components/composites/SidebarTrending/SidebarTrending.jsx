@@ -18,7 +18,7 @@ const sidebarTrendingData = [
 const SidebarTrending = () => {
   return (
     <div className="sidebar-trending">
-      <h4 className="sidebar-trending_heading">Trending</h4>
+      <h4 className="sidebar-trending_label">Trending</h4>
       <ul className="sidebar-trending_list">
         {sidebarTrendingData.map((each) => (
           <li key={each.id}>

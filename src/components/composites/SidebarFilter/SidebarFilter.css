@@ -1,10 +1,8 @@
 .sidebar-filter{
     padding: var(--space-md) 0;
-    border-bottom: 1px solid var(--color-border);
 }
 
 .sidebar-filter_header{
-    width: 100%;
     height: 2.8rem;
     display: flex;
     justify-content: space-between;
@@ -14,9 +12,10 @@
 
 .sidebar-filter_header_clear-btn{
     background-color: transparent;
-    padding: 4px 8px;
+    padding: var(--space-xs) var(--space-sm);
     border: 1px solid var(--color-border);
-    border-radius: 8px;
+    border-radius: var(--radius-sm);
+    transition: border-color .2s ease-in-out;
 }
 
 .sidebar-filter_header_clear-btn:hover{

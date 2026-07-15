@@ -7,8 +7,10 @@ import useToggle from "@/hooks/shared/useToggle.js";
 const Header = () => {
   return (
     <div className="header">
-      <Navbar/>
-      <Filterbar/>
+      <div className="header_inner">
+        <Navbar/>
+        <Filterbar/>
+      </div>
     </div>
   );
 };

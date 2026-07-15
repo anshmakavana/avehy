@@ -20,10 +20,10 @@ const FilterbarNavigation = () => {
 
   return (
     <ul className="filterbar-navigation">
-      {filterbarNavigationItems.map((eachItem) => (
-        <li key={eachItem.id} className="filterbar-navigation_item">
-          <Button onClick={openDropdown} id={eachItem.id}>
-            {eachItem.label}
+      {filterbarNavigationItems.map((each) => (
+        <li key={each.id}>
+          <Button onClick={openDropdown} id={each.id}>
+            {each.label}
             <Image src={chevronIcon} />
           </Button>
         </li>

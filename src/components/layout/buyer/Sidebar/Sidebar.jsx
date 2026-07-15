@@ -15,14 +15,19 @@ const Sidebar = () => {
 
   return (
     <div className={`sidebar ${isSidebarOpen ? "is-open" : ""}`}>
-      <div className="sidebar_content">
+      <div className="sidebar_inner">
         <SidebarHeader />
         <SidebarTrending />
+        <hr />
         <SidebarFilters />
+        <hr />
         <SidebarSorter />
       </div>
 
-      <Button className="sidebar_close-btn" onClick={() => setIsSidebarOpen(false)}>
+      <Button
+        className="sidebar_close-btn"
+        onClick={() => setIsSidebarOpen(false)}
+      >
         <Image src={crossIcon} alt="cross icon" />
       </Button>
     </div>

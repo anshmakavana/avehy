@@ -1,7 +1,9 @@
 .navbar{
-    height: var(--navbar-height);
-    max-width: var(--content-width);
-    margin: auto;
-    padding: 0px var(--space-md);
+    height: 40px;
     display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: 0 var(--space-md);
+    margin-bottom: var(--space-md);
+    overflow: hidden;
 }

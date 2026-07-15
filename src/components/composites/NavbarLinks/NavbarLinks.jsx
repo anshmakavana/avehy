@@ -5,22 +5,22 @@ import { NavLink } from "react-router-dom";
 const navbarLinks = [
   {
     id: 1,
-    value: "Home",
+    label: "Home",
     path: "/",
   },
   {
     id: 2,
-    value: "Store",
+    label: "Store",
     path: "/Store",
   },
   {
     id: 3,
-    value: "About",
+    label: "About",
     path: "/About",
   },
   {
     id: 4,
-    value: "Contact",
+    label: "Contact",
     path: "/Contact",
   },
 ];
@@ -34,7 +34,7 @@ const NavbarLinks = () => (
           className={({ isActive }) => (isActive ? "active" : "")}
           end={each.path === "/"}
         >
-          {each.value}
+          {each.label}
         </NavLink>
       </li>
     ))}

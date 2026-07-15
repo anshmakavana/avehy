@@ -1,12 +1,12 @@
 // SidebarFilterWrapper.jsx
 import { useState, useEffect } from "react";
-import "./SidebarFilterWrapper.css";
+import "./SidebarFilterList.css";
 import Button from "../../primitives/Button";
 import Image from "../../primitives/Image";
 import InputGroup from "../InputGroup";
 import chevronIcon from "@/assets/icons/chevron_icon.svg";
 
-const SidebarFilterWrapper = ({
+const SidebarFilterList = ({
   columnData,
   toggleFilter,
   isOpen,
@@ -59,39 +59,39 @@ const SidebarFilterWrapper = ({
     // sort them alphabetically (A-Z)
     return a.value.localeCompare(b.value);
   });
+
   return (
-    <li className="sidebar-filter-wrapper">
-      <Button
-        className={`sidebar-filter-wrapper_btn ${isOpen ? "is-open" : ""}`}
-        onClick={handleOnClick}
-      >
-        <p className="sidebar-filter-wrapper_btn_text">{columnData.label}</p>
-        {checkedCount > 0 && (
-          <p className="sidebar-filter-wrapper_btn_counter">{checkedCount}</p>
-        )}
-        <Image src={chevronIcon} className={isOpen ? "rotate" : ""} />
-      </Button>
-      <div
-        className={`sidebar-filter-wrapper_list_buffer ${isOpen ? "is-open" : ""}`}
-      ></div>
-      <ul className={`sidebar-filter-wrapper_list ${isOpen ? "is-open" : ""}`}>
-        {sortedValues.map((each) => (
-          <li key={each.id} className="sidebar-filter-wrapper_list_item">
-            <InputGroup
-              type="checkbox"
-              label={each.value}
-              className="input-group_checkbox"
-              checked={!!checkedItems[each.id]}
-              onChange={(e) => handleOnChange(each, e.target.checked)}
-            />
-          </li>
-        ))}
-      </ul>
-      <div
-        className={`sidebar-filter-wrapper_list_buffer ${isOpen ? "is-open" : ""}`}
-      ></div>
-    </li>
+    <ul className="sidebar-filter-list">
+      <li className="sidebar-filter-list_item">
+        <Button className={isOpen ? "is-open" : ""} onClick={handleOnClick}>
+          <p className="sidebar-filter-list_item_label">{columnData.label}</p>
+          {checkedCount > 0 && <p>{checkedCount}</p>}
+          <Image src={chevronIcon} className={isOpen ? "rotate" : ""} />
+        </Button>
+        <div
+          className={`sidebar-filter-list_item_buffer ${isOpen ? "is-open" : ""}`}
+        ></div>
+        <ul
+          className={`sidebar-filter-list_item_options ${isOpen ? "is-open" : ""}`}
+        >
+          {sortedValues.map((each) => (
+            <li key={each.id} className="sidebar-filter-wrapper_list_item">
+              <InputGroup
+                type="checkbox"
+                label={each.value}
+                className="input-group_checkbox"
+                checked={!!checkedItems[each.id]}
+                onChange={(e) => handleOnChange(each, e.target.checked)}
+              />
+            </li>
+          ))}
+        </ul>
+        <div
+          className={`sidebar-filter-list_item_buffer ${isOpen ? "is-open" : ""}`}
+        ></div>
+      </li>
+    </ul>
   );
 };
 
-export default SidebarFilterWrapper;
+export default SidebarFilterList;

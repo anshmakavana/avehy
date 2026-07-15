@@ -11,11 +11,11 @@ html {
 body {
   min-width: 360px;
 
-  background-color: var(--color-secondary);
-  color: var(--color-primary);
+  background-color: var(--color-body);
+  color: var(--color-text);
 
   font-family: var(--font-primary);
-  line-height: 1.5;
+  line-height: 1.4;
 
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;

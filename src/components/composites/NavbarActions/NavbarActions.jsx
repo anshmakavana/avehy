@@ -10,14 +10,12 @@ import { useUi } from "../../../context/UiContext";
 
 const navbarActions = [
   {
-    id: 1,
-    alt: "cart",
+    id: "cart",
     src: cartIcon,
     path: "/cart",
   },
   {
-    id: 2,
-    alt: "profile",
+    id: "user",
     src: profileIcon,
     path: "/profile",
   },
@@ -32,24 +30,24 @@ const NavbarActions = () => {
   };
 
   return (
-    <ul className="navbar-actions">
-      {navbarActions.map((each) => (
-        <li key={each.id} className="navbar-actions_item">
-          <NavLink
-            to={each.path}
-            className={({ isActive }) => (isActive ? "active" : "")}
-            end={each.path === "/"}
-          >
-            <img src={each.src} alt={each.alt} />
-          </NavLink>
-        </li>
-      ))}
-      <li key="menu" className="navbar-actions_item">
-        <Button onClick={openDropdown} className="navbar-actions_menu-btn">
-          <Image src={menuIcon} alt="menu_icon" />
-        </Button>
-      </li>
-    </ul>
+    <div className="navbar-actions">
+      <ul className="navbar-actions_list">
+        {navbarActions.map((each) => (
+          <li key={each.id}>
+            <NavLink
+              to={each.path}
+              className={({ isActive }) => (isActive ? "active" : "")}
+              end={each.path === "/"}
+            >
+              <img src={each.src} alt={each.id} />
+            </NavLink>
+          </li>
+        ))}
+      </ul>
+      <Button onClick={openDropdown} className="navbar-actions_menu-btn">
+        <Image src={menuIcon} alt="menu_icon" />
+      </Button>
+    </div>
   );
 };
 

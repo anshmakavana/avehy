@@ -1,15 +1,13 @@
 .filterbar{
-    max-width: var(--content-width);
-    margin: auto;
     display: flex;
     align-items: flex-end;
     gap: var(--space-md);
-    padding: var(--space-sm) var(--space-md);
-    position: relative;
+    padding: 0 var(--space-md);
 }
 
 .filterbar_open-btn{
     display: flex;
+    justify-content: center;
     align-items: center;
     gap: var(--space-xs);
     background-color: var(--color-primary);

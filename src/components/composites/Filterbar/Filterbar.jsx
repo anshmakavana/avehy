@@ -15,7 +15,6 @@ const Filterbar = () => {
     <div className="filterbar">
       <Button
         className="filterbar_open-btn"
-        aria-label="Filter"
         onClick={() => setIsSidebarOpen(true)}
       >
         <Image src={listIcon} /> All

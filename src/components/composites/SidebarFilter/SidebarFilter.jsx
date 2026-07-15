@@ -2,7 +2,7 @@
 import { useState } from "react";
 import "./SidebarFilter.css";
 import Button from "@/components/primitives/Button";
-import SidebarFilterWrapper from "../SidebarFilterWrapper";
+import SidebarFilterList from "../SidebarFilterList";
 
 const sidebarFilterData = [
   {
@@ -52,15 +52,15 @@ const sidebarFilterData = [
 ];
 
 const SidebarFilter = () => {
-  const [openedFilterId, setOpenedFilterId] = useState("prices");
+  const [activeFilter, setActiveFilter] = useState("prices");
   const [resetTrigger, setResetTrigger] = useState(0);
 
   const handleOnToggle = (id) => {
-    if (id === openedFilterId) {
-      setOpenedFilterId("");
+    if (id === activeFilter) {
+      setActiveFilter("");
       return;
     }
-    setOpenedFilterId(id);
+    setActiveFilter(id);
   };
 
   const handleOnReset = () => {
@@ -72,22 +72,21 @@ const SidebarFilter = () => {
       <div className="sidebar-filter_header">
         <h4 className="sidebar-filter_header_title">Filter products</h4>
         <Button
-          children="Reset"
           className="sidebar-filter_header_clear-btn"
           onClick={handleOnReset}
-        />
+        >
+          Reset
+        </Button>
       </div>
-      <ul className="sidebar-filter_list">
-        {sidebarFilterData.map((each) => (
-          <SidebarFilterWrapper
-            key={each.id}
-            columnData={each}
-            toggleFilter={handleOnToggle}
-            isOpen={each.id === openedFilterId}
-            resetTrigger={resetTrigger}
-          />
-        ))}
-      </ul>
+      {sidebarFilterData.map((each) => (
+        <SidebarFilterList
+          key={each.id}
+          columnData={each}
+          toggleFilter={handleOnToggle}
+          isOpen={each.id === activeFilter}
+          resetTrigger={resetTrigger}
+        />
+      ))}
     </div>
   );
 };

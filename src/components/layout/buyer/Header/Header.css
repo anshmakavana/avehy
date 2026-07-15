@@ -1,6 +1,12 @@
 .header{
     position: sticky;
     top: 0;
-    background-color: var(--color-white);
     box-shadow: var(--shadow-ring-md);
+    background-color: var(--color-white);
+}
+
+.header_inner{
+    max-width: var(--content-width);
+    padding: var(--space-md) 0;
+    margin: auto;
 }

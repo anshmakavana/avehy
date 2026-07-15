@@ -23,6 +23,7 @@ const Dropdown = ({ children }) => {
   // useEffect(() => {
   //   const handleResize = () => {
   //     setIsDropdownOpen(false);
+  //     activeDropdown(null)
   //   };
 
   //   window.addEventListener("resize", handleResize);

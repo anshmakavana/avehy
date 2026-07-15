@@ -11,12 +11,12 @@
     outline: none;
     border: none;
     border-radius: var(--radius-xs);
-    padding: 8px 11px ;
-    flex: 1 1 auto;
+    padding: var(--space-sm) 11px ;
+    flex: 1 1 100%;
 }
 
 .searchbar_search-btn{
-    padding: 8px 16px;
+    padding: var(--space-sm) var(--space-md);
     background-color: var(--color-primary);
     border: none;
     border-radius: var(--radius-xs);

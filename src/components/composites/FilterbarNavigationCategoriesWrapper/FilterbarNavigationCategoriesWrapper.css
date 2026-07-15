@@ -12,7 +12,7 @@
   pointer-events: none;
   border: none;
   background-color: transparent;
-  color: inherit;
+  color: var(--color-accent);
   text-align: start;
 }
 

@@ -5,8 +5,12 @@ import FooterLegal from "../../../composites/FooterLegal";
 
 const Footer = () => (
   <div className="footer">
-    <FooterLinks />
-    <FooterLegal/>
+    <div className="footer_links">
+      <FooterLinks />
+    </div>
+    <div className="footer-legal">
+      <FooterLegal />
+    </div>
   </div>
 );
 

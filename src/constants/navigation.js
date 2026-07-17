@@ -1,4 +1,4 @@
-export const filterbarNavigationCategoriesData = [
+export const navigationCategoriesData = [
     // =========================
     // Furniture
     // =========================
@@ -405,7 +405,7 @@ export const filterbarNavigationCategoriesData = [
 //     }
 // ];
 
-export const filterbarNavigationAreasData = [
+export const navigationAreasData = [
     { id: "living-room", label: "Living Room" },
     { id: "bedroom", label: "Bedroom" },
     { id: "dining-room", label: "Dining Room" },

@@ -9,7 +9,7 @@ const Auth = () => {
 
   return (
     <div className="auth">
-      <Logo className='named-logo-lg' alt='named-logo_dark'/>
+      <Logo className='logo-xl' alt='named-logo_black'/>
 
       <AuthForm
         value={contact}

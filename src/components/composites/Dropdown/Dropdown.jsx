@@ -4,8 +4,8 @@ import Button from "../../primitives/Button/Button";
 import Image from "@/components/primitives/Image";
 import crossIcon from "@/assets/icons/cross_icon.svg";
 import NavbarLinks from "../NavbarLinks";
-import FilterbarNavigationCategories from "../FilterbarNavigationCategories";
-import FilterbarNavigationAreas from "../FilterbarNavigationAreas";
+import NavigationCategories from "../NavigationCategories";
+import NavigationAreas from "../NavigationAreas";
 import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import { useUi } from "../../../context/UiContext";
@@ -13,6 +13,10 @@ import { useUi } from "../../../context/UiContext";
 const Dropdown = ({ children }) => {
   const { activeDropdown, isDropdownOpen, setIsDropdownOpen } = useUi();
   const location = useLocation();
+
+  const closeDropdown = () => {
+    setIsDropdownOpen(false);
+  };
 
   useEffect(() => {
     if (isDropdownOpen) {
@@ -32,13 +36,12 @@ const Dropdown = ({ children }) => {
 
   return (
     <div className={`dropdown ${isDropdownOpen ? "is-open" : ""}`}>
-      {activeDropdown === "mobile-nav" && <NavbarLinks />}
-      {activeDropdown === "categories" && <FilterbarNavigationCategories />}
-      {activeDropdown === "areas" && <FilterbarNavigationAreas />}
-      <Button
-        className="dropdown_close-btn"
-        onClick={() => setIsDropdownOpen(false)}
-      >
+      <div className="dropdown_inner">
+        {activeDropdown === "mobile-nav" && <NavbarLinks />}
+        {activeDropdown === "categories" && <NavigationCategories />}
+        {activeDropdown === "areas" && <NavigationAreas />}
+      </div>
+      <Button className="dropdown_close-btn" onClick={closeDropdown}>
         <Image src={crossIcon} alt="cross icon" />
       </Button>
     </div>

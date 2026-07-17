@@ -1,0 +1,12 @@
+.navigation-areas-list{
+    max-height: 300px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+.navigation-areas-list li button{
+    height: 120px;
+    width: 120px;
+}

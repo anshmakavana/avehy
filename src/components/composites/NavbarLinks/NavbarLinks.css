@@ -5,11 +5,12 @@
   flex: 1 1 auto;
 }
 
-.navbar-links_item a{
+.navbar-links_item a {
   padding: var(--space-xs);
 }
 
-.navbar-links_item a:hover {
+.navbar-links_item a:hover,
+.navbar-links_item a.active {
   text-decoration: underline;
 }
 

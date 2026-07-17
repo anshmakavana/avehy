@@ -1,0 +1,5 @@
+.store-content {
+  height: 2000px;
+  /* border: 1px solid olive; */
+  padding: var(--space-sm) var(--space-md);
+}

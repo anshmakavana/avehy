@@ -1,6 +1,6 @@
 // FooterLinks.jsx
 import "./FooterLinks.css";
-import FooterLinksWrapper from "../FooterLinksWrapper";
+import FooterLinksGroup from "../FooterLinksGroup";
 
 const footerData = [
   {
@@ -48,7 +48,7 @@ const footerData = [
 const FooterLinks = () => (
   <ul className="footer-links">
     {footerData.map((column) => (
-      <FooterLinksWrapper key={column.id} columnData={column} />
+      <FooterLinksGroup key={column.id} columnData={column} />
     ))}
   </ul>
 );

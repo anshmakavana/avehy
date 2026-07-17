@@ -11,7 +11,7 @@
     outline: none;
     border: none;
     border-radius: var(--radius-xs);
-    padding: var(--space-sm) 11px ;
+    padding: var(--space-sm) var(--space-md) ;
     flex: 1 1 100%;
 }
 

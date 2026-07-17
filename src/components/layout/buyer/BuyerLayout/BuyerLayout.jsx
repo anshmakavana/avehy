@@ -6,10 +6,8 @@ import Sidebar from "../Sidebar";
 import Dropdown from "../../../composites/Dropdown";
 import Overlay from "../../../composites/Overlay/Overlay";
 import { Outlet } from "react-router-dom";
-import { useUi } from "../../../../context/UiContext";
 
 const BuyerLayout = () => {
-  const { isSidebarOpen, isDropdownOpen, closeAllPanels } = useUi();
 
   return (
     <div className="buyer-layout">
@@ -25,10 +23,7 @@ const BuyerLayout = () => {
 
       <Sidebar />
 
-      <Overlay
-        isOpen={isSidebarOpen || isDropdownOpen}
-        onClick={closeAllPanels}
-      />
+      <Overlay/>
     </div>
   );
 };

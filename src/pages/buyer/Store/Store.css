@@ -1,3 +1,32 @@
-.store{
-    height: 1000px;
+.store {
+  background-color: var(--color-white);
+}
+
+.store_inner {
+  max-width: var(--content-width);
+  margin: auto;
+  display: flex;
+  padding: var(--space-md) 0;
+}
+
+.store_inner_product-control {
+  flex: 0 0 260px;
+  /* padding: 4px;
+    border: 1px solid blue; */
+}
+
+.store_inner_content {
+  flex: 1 1 auto;
+  /* padding: 4px;
+    border: 1px solid orange; */
+}
+
+@media (max-width: 768px) {
+  .store_inner {
+    flex-direction: column;
+  }
+
+  .store_inner_product-control {
+    flex: 1 1 auto;
+  }
 }

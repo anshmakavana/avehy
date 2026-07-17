@@ -1,5 +1,10 @@
 /* utilities.css */
 
+/* Color */
+.color-accent{
+    color: var(--color-accent);
+}
+
 /* Spacing */
 .mt-sm {
     margin-top: var(--space-sm);

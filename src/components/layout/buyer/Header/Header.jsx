@@ -1,7 +1,7 @@
 // Header.jsx
 import "./Header.css";
 import Navbar from "../../../composites/Navbar";
-import Filterbar from "../../../composites/Filterbar";
+import Utilitybar from "../../../composites/Utilitybar";
 import useToggle from "@/hooks/shared/useToggle.js";
 
 const Header = () => {
@@ -9,7 +9,7 @@ const Header = () => {
     <div className="header">
       <div className="header_inner">
         <Navbar/>
-        <Filterbar/>
+        <Utilitybar/>
       </div>
     </div>
   );

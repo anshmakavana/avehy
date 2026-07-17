@@ -1,0 +1,22 @@
+.navigation-categories {
+  max-width: var(--content-width);
+  padding: 0 var(--space-md);
+  margin: auto;
+  background-color: transparent;
+}
+
+.navigation-categories_title {
+  margin-bottom: var(--space-lg);
+}
+
+.navigation-categories_groups {
+  columns: 4;
+  column-gap: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .navigation-categories_groups {
+    display: flex;
+    flex-direction: column;
+  }
+}

@@ -25,10 +25,6 @@ input,
 textarea,
 select {
     font: inherit;
-    line-height: normal;
-}
-
-button{
     cursor: pointer;
     color: inherit;
 }

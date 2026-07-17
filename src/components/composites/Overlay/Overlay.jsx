@@ -1,10 +1,16 @@
 // Overlay.jsx
 import { createPortal } from "react-dom";
 import "./Overlay.css";
+import { useUi } from "../../../context/UiContext";
 
-const Overlay = ({ isOpen, onClick }) => {
+const Overlay = () => {
+  const { isSidebarOpen, isDropdownOpen, closeAllPanels } = useUi();
+
   return createPortal(
-    <div className={`overlay ${isOpen ? "is-open" : ""}`} onClick={onClick} />,
+    <div
+      className={`overlay ${isDropdownOpen || isSidebarOpen ? "is-open" : ""}`}
+      onClick={closeAllPanels}
+    />,
     document.body,
   );
 };

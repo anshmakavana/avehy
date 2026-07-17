@@ -6,8 +6,8 @@ import Logo from "@/components/composites/Logo";
 
 const SidebarHeader = () => (
   <div className="sidebar-header">
-    <Link to='/auth'>
-      <Logo className="logo-md" alt="named-logo_light" />, Sign in
+    <Link to="/auth">
+      <Logo className="logo-md" alt="named-logo_white" />, Sign in
     </Link>
   </div>
 );

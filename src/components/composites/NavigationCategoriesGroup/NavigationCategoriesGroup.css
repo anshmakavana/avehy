@@ -1,25 +1,32 @@
 .navigation-categories-group {
   background-color: transparent;
   margin-bottom: var(--space-md);
+  /* break-inside: avoid; */
+
 }
 
 .navigation-categories-group_title {
   width: 100%;
   display: flex;
   align-items: center;
-  padding: var(--space-sm) 0;
+  padding: var(--space-sm) var(--space-md);
+  padding-right: 0;
   font-size: var(--text-sm);
   font-weight: 600;
   pointer-events: none;
   border: none;
-  background-color: transparent;
-  color: var(--color-accent);
+  background-color: var(--color-tertiary);
+  /* color: var(--color-accent); */
   text-align: start;
 }
 
 .navigation-categories-group_title img {
   display: none;
   margin-left: auto;
+}
+
+.navigation-categories-group_links{
+  padding-left: var(--space-md);
 }
 
 .navigation-categories-group_links li a {
@@ -39,6 +46,8 @@
   }
 
   .navigation-categories-group_title {
+    background-color: transparent;
+    padding: var(--space-sm) 0;
     pointer-events: auto;
   }
 

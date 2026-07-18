@@ -11,12 +11,16 @@
 
 .navigation-categories_groups {
   columns: 4;
-  column-gap: var(--space-md);
+  column-gap: 0;
+  column-rule: 1px solid var(--color-border);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
 }
 
 @media (max-width: 768px) {
   .navigation-categories_groups {
     display: flex;
     flex-direction: column;
+    border: none;
   }
 }

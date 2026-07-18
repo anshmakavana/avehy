@@ -8,7 +8,7 @@ const Overlay = () => {
 
   return createPortal(
     <div
-      className={`overlay ${isDropdownOpen || isSidebarOpen ? "is-open" : ""}`}
+      className={`overlay ${isSidebarOpen ? "is-open" : ""}`}
       onClick={closeAllPanels}
     />,
     document.body,

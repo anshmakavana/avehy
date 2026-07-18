@@ -8,9 +8,15 @@ import Dropdown from "../Dropdown";
 const Navbar = () => {
   return (
     <div className="navbar">
-      <Logo className="logo-lg" alt='logo_black' />
-      <NavbarLinks />
-      <NavbarActions/>
+      <div className="navbar_logo">
+        <Logo className="logo-lg" alt="logo_black" />
+      </div>
+      <div className="navbar_links">
+        <NavbarLinks />
+      </div>
+      <div className="navbar_action">
+        <NavbarActions />
+      </div>
     </div>
   );
 };

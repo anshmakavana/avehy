@@ -2,7 +2,6 @@
   display: flex;
   justify-content: space-evenly;
   align-items: center;
-  flex: 1 1 auto;
 }
 
 .navbar-links_item a {
@@ -16,6 +15,13 @@
 
 @media (max-width: 768px) {
   .navbar-links {
-    display: none;
+    flex-direction: column;
+    gap: var(--space-xl);
+    margin-top: var(--space-xl);
+  }
+
+  .navbar-links_item a{
+    font-size: var(--text-xl);
+    font-weight: 500;
   }
 }

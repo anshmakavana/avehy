@@ -51,12 +51,12 @@
 
   .footer-links-group_links.is-open {
     padding-bottom: var(--space-sm);
-    max-height: 400px;
+    max-height: 280px;
     overflow: auto;
   }
 
   .footer-links-group_links li {
-    transform: translateY(-16px);
+    transform: translateY(-40px);
     opacity: 0;
     transition:
       transform 0.2s ease-in-out,

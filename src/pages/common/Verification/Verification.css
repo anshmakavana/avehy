@@ -1,6 +1,7 @@
 /* pages/common/Verification/Verification.css */
 .verification {
   height: 100vh;
+  min-height: var(--page-min-height);
   display: flex;
   flex-direction: column;
   justify-content: center;

@@ -7,6 +7,7 @@ import BuyerLayout from "@/components/layout/buyer/BuyerLayout";
 // common pages
 import Auth from "@/pages/common/Auth";
 import Verification from "./pages/common/Verification";
+import NotFound from "./pages/common/NotFound";
 
 // buyer pages
 import Home from "@/pages/buyer/Home";
@@ -23,17 +24,15 @@ const AppRouter = () => (
 
     <Route path="/" element={<BuyerLayout />}>
       <Route index element={<Home />} />
-      <Route path="store" element={<Store/>} />
-      {/* <Route path="/store" element={Store}>
-        <Route index element={<StoreDefault />}></Route>
-        <Route path="categories/:category" element={<StoreCategories />} />
-        <Route path="categories/:category/areas/:area" element={<StoreAreasCategories />} />
-      </Route> */}
+      <Route path="store" element={<Store />} />
+
       <Route path="about" element={<About />} />
       <Route path="contact" element={<Contact />} />
       <Route path="cart" element={<Cart />} />
       <Route path="profile" element={<Profile />} />
     </Route>
+
+    <Route path="*" element={<NotFound />} />
   </Routes>
 );
 

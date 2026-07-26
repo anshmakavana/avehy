@@ -1,0 +1,10 @@
+.not-found {
+  height: 100vh;
+  min-height: var(--page-min-height);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-xl);
+  background-color: var(--color-white);
+}

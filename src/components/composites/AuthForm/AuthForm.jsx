@@ -1,46 +1,51 @@
 // AuthForm.jsx
 import Button from "@/components/primitives/Button";
 import InputGroup from "../InputGroup";
+import useAuth from "@/hooks/shared/useAuth";
 import "./AuthForm.css";
 
-const AuthForm = ({ value, error, onChange, onSubmit }) => (
-  <div className="auth-form">
-    <h3>Log in or create account</h3>
+const AuthForm = () => {
+  const { contact, error, handleChange, handleSubmit } = useAuth();
 
-    <p>For a better experience, log in or create an account.</p>
+  return (
+    <div className="auth-form">
+      <h3>Log in or create account</h3>
 
-    <InputGroup
-      type="text"
-      label="Enter mobile number or email"
-      placeholder=""
-      className="input-group_text"
-      value={value}
-      error={error}
-      onChange={onChange}
-    />
+      <p>For a better experience, log in or create an account.</p>
 
-    <small>
-      By continuing, you agree to wannatie's{" "}
-      <a href="" className="color-accent">
-        Terms of Use
-      </a>{" "}
-      &{" "}
-      <a href="" className="color-accent">
-        Privacy Policy
-      </a>
-      .
-    </small>
+      <InputGroup
+        type="text"
+        label="Enter mobile number or email"
+        placeholder=""
+        className="input-group_text"
+        value={contact}
+        error={error}
+        onChange={handleChange}
+      />
 
-    <Button
-      children="Continue"
-      className="auth-form_submit-btn"
-      onClick={onSubmit}
-    />
+      <small>
+        By continuing, you agree to wannatie's{" "}
+        <a href="" className="color-accent">
+          Terms of Use
+        </a>{" "}
+        &{" "}
+        <a href="" className="color-accent">
+          Privacy Policy
+        </a>
+        .
+      </small>
 
-    <hr />
+      <Button
+        children="Continue"
+        className="auth-form_submit-btn"
+        onClick={handleSubmit}
+      />
 
-    <small>© 2026 wannatie.com, Ltd. or its affiliates.</small>
-  </div>
-);
+      <hr />
+
+      <small>© 2026 wannatie.com, Ltd. or its affiliates.</small>
+    </div>
+  );
+};
 
 export default AuthForm;

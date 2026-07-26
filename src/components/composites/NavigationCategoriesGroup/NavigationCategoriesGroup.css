@@ -1,7 +1,7 @@
 .navigation-categories-group {
   background-color: transparent;
   margin-bottom: var(--space-md);
-  /* break-inside: avoid; */
+  break-inside: avoid;
 
 }
 

@@ -1,0 +1,29 @@
+.not-found-card {
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: var(--space-xl);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-ring-md);
+}
+
+.not-found-card_msg {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-xs);
+}
+
+.not-found-card img {
+  width: 24px;
+}
+
+.not-found-card_continue-btn {
+  text-align: center;
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+  border-radius: var(--radius-sm);
+}

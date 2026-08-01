@@ -15,7 +15,6 @@
 }
 
 .dropdown.is-open {
-  /* top: 0; */
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
@@ -38,19 +37,8 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
   padding: var(--space-xs);
-  transition: border 0.2s ease-in-out;
 }
 
 .dropdown_close-btn:hover {
   border: 1px solid var(--color-primary);
 }
-
-/* .dropdown .navbar-links {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.dropdown .navbar-links a {
-  font-size: var(--text-lg);
-} */

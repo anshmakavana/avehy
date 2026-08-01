@@ -4,7 +4,6 @@
 
 .footer-links-group_title {
   padding: var(--space-sm) 0;
-  font-weight: 500;
   border: none;
   background-color: transparent;
   color: var(--color-accent);

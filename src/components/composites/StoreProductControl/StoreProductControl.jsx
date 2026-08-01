@@ -12,9 +12,8 @@ const StoreProductControl = () => {
   };
   return (
     <div className="store-product-control">
-      <div className="store-product-control_deks">
-        <ProductControl />
-      </div>
+      <ProductControl className="store-product-control_deks" />
+
       <div className="store-product-control_mobile">
         <Button onClick={openSidebar}>Filters</Button>
         <p>1500 Results</p>

@@ -1,8 +1,16 @@
+.store-product-control {
+  flex: 0 0 260px;
+}
+
 .store-product-control_mobile {
   display: none;
 }
 
 @media (max-width: 768px) {
+  .store-product-control {
+    flex: 1 1 auto;
+  }
+
   .store-product-control_deks {
     display: none;
   }

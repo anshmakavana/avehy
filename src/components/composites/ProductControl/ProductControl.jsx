@@ -3,18 +3,13 @@ import ProductFilter from "../ProductFilter";
 import ProductsSorter from "../ProductSorter";
 import "./ProductControl.css";
 
-const ProductControl = () => {
+const ProductControl = ({ className }) => {
   return (
-    <div className="product-control">
-      <div className="product-control_product-sorter">
-        <ProductsSorter />
-      </div>
+    <div className={`product-control ${className}`}>
+      <ProductsSorter />
       <hr />
-      <div className="product-control_product-filter">
-        <ProductFilter />
-      </div>
+      <ProductFilter />
       <hr />
-
     </div>
   );
 };

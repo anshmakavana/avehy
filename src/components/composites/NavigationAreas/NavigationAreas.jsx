@@ -6,6 +6,7 @@ import Image from "../../primitives/Image";
 import chevronIcon from "@/assets/icons/chevron_icon.svg";
 import { navigationAreasData } from "../../../constants/navigation";
 import NavigationAreasList from "../NavigationAreasList";
+import NavigationAreaCategories from "../NavigationAreaCategories";
 import { useState } from "react";
 
 const NavigationAreas = () => {
@@ -44,7 +45,7 @@ const NavigationAreas = () => {
         </h3>
       </div>
       {roomSelected.selected ? (
-        "Categories which belongs to selected room."
+        <NavigationAreaCategories />
       ) : (
         <NavigationAreasList
           navigationAreasData={navigationAreasData}

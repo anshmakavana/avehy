@@ -1,20 +1,31 @@
 .navigation-areas {
-  width: 100%;
+  max-width: var(--content-width);
+  padding: 0 var(--space-md);
+  margin: auto;
+  background-color: transparent;
 }
 
 .navigation-areas_header {
   display: flex;
   align-items: center;
+  gap: var(--space-md);
   padding-bottom: var(--space-lg);
 }
 
 .navigation-areas_header_back-btn {
   padding: var(--space-xs);
   background-color: transparent;
-  border: none;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
   transform: rotate(90deg);
+}
+
+.navigation-areas_header_back-btn:hover{
+  border-color: var(--color-primary);
 }
 
 .navigation-areas_header_back-btn.is-hidden{
   display: none;
 }
+
+

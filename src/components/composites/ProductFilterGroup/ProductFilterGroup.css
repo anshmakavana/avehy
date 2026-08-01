@@ -9,7 +9,6 @@
   background-color: transparent;
   display: flex;
   align-items: center;
-  transition: background-color 0.2s ease-in-out;
 }
 
 .product-filter-group_title.is-open,
@@ -47,7 +46,6 @@
   padding: var(--space-xs) var(--space-sm);
   display: flex;
   align-items: center;
-  padding-left: var(--space-md);
 }
 
 .product-filter-group_buffer {

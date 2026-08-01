@@ -34,7 +34,6 @@
   background-color: transparent;
   border: 1px solid var(--color-border);
   border-radius: var(--space-sm);
-  transition: border-color .2s ease-in-out;
 }
 
 .products-sorter_selection select:hover,

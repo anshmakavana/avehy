@@ -1,0 +1,12 @@
+.store-inner {
+  max-width: var(--content-width);
+  margin: auto;
+  display: flex;
+  padding: var(--space-md) 0;
+}
+
+@media (max-width: 768px) {
+  .store-inner {
+    flex-direction: column;
+  }
+}

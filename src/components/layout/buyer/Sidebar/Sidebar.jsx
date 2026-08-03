@@ -3,9 +3,6 @@ import "./Sidebar.css";
 import Button from "../../../primitives/Button/Button";
 import Image from "@/components/primitives/Image";
 import crossIcon from "@/assets/icons/cross_icon.svg";
-import useToggle from "@/hooks/shared/useToggle";
-import SidebarHeader from "../../../composites/SidebarHeader";
-import NavigationTrending from "../../../composites/NavigationDiscover";
 import { useUi } from "../../../../context/UiContext";
 import SidebarInner from "../../../composites/SidebarInner";
 

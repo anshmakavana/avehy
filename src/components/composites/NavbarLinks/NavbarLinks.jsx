@@ -4,24 +4,20 @@ import { NavLink } from "react-router-dom";
 
 const navbarLinks = [
   {
-    id: 1,
+    id: 'home',
     label: "Home",
-    path: "/",
   },
   {
-    id: 2,
+    id: 'store',
     label: "Store",
-    path: "/Store",
   },
   {
-    id: 3,
+    id: 'about',
     label: "About",
-    path: "/About",
   },
   {
-    id: 4,
+    id: 'contact',
     label: "Contact",
-    path: "/Contact",
   },
 ];
 
@@ -30,7 +26,7 @@ const NavbarLinks = () => (
     {navbarLinks.map((each) => (
       <li key={each.id} className="navbar-links_item">
         <NavLink
-          to={each.path}
+          to={each.id}
           className={({ isActive }) => (isActive ? "active" : "")}
           end={each.path === "/"}
         >

@@ -3,15 +3,15 @@ import { UiProvider } from "./UiContext";
 // import { CartProvider } from "./CartContext"; <-- Easily add this later
 
 const AppStateProvider = ({ children }) => {
-    return (
-        <UiProvider>
-            {/* <AuthProvider> */}
-            {/* <CartProvider> */}
-            {children}
-            {/* </CartProvider> */}
-            {/* </AuthProvider> */}
-        </UiProvider>
-    );
+  return (
+    <UiProvider>
+      {/* <AuthProvider> */}
+      {/* <CartProvider> */}
+      {children}
+      {/* </CartProvider> */}
+      {/* </AuthProvider> */}
+    </UiProvider>
+  );
 };
 
-export default AppStateProvider
+export default AppStateProvider;

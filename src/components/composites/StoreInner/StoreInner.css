@@ -1,5 +1,5 @@
 .store-inner {
-  max-width: var(--content-width);
+  max-width: var(--content-max-width);
   margin: auto;
   display: flex;
   padding: var(--space-md) 0;

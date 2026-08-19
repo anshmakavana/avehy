@@ -13,7 +13,8 @@ const useAuth = () => {
     }
   }
 
-  const handleSubmit = () => {
+  const handleSubmit = (e) => {
+    e.preventDefault()
     const cleanedContact = contact.trim()
 
     if (!validateContact(cleanedContact)) {

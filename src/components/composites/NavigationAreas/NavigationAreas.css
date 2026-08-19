@@ -1,5 +1,5 @@
 .navigation-areas {
-  max-width: var(--content-width);
+  max-width: var(--content-max-width);
   padding: 0 var(--space-md);
   margin: auto;
   background-color: transparent;

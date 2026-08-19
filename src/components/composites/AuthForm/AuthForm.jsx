@@ -8,7 +8,7 @@ const AuthForm = () => {
   const { contact, error, handleChange, handleSubmit } = useAuth();
 
   return (
-    <div className="auth-form">
+    <form className="auth-form" onSubmit={handleSubmit}>
       <h3>Log in or create account</h3>
 
       <p>For a better experience, log in or create an account.</p>
@@ -35,16 +35,14 @@ const AuthForm = () => {
         .
       </small>
 
-      <Button
-        children="Continue"
-        className="auth-form_submit-btn"
-        onClick={handleSubmit}
-      />
+      <Button type="submit" className="auth-form_submit-btn">
+        Continue
+      </Button>
 
       <hr />
 
       <small>© 2026 wannatie.com, Ltd. or its affiliates.</small>
-    </div>
+    </form>
   );
 };
 

@@ -3,7 +3,6 @@ import "./Dropdown.css";
 import Button from "../../primitives/Button/Button";
 import Image from "@/components/primitives/Image";
 import crossIcon from "@/assets/icons/cross_icon.svg";
-import NavbarLinks from "../NavbarLinks";
 import NavigationCategories from "../NavigationCategories";
 import NavigationAreas from "../NavigationAreas";
 import { useLocation } from "react-router-dom";
@@ -37,7 +36,6 @@ const Dropdown = ({ children }) => {
   return (
     <div className={`dropdown ${isDropdownOpen ? "is-open" : ""}`}>
       <div className="dropdown_inner">
-        {activeDropdown === "mobile-nav" && <NavbarLinks />}
         {activeDropdown === "categories" && <NavigationCategories />}
         {activeDropdown === "areas" && <NavigationAreas />}
       </div>

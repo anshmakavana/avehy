@@ -1,16 +1,10 @@
 // Footer.jsx
 import "./Footer.css";
-import FooterLinks from "../../../composites/FooterLinks";
-import FooterLegal from "../../../composites/FooterLegal";
+import FooterInner from "../../../composites/FooterInner";
 
 const Footer = () => (
   <div className="footer">
-    <div className="footer_links">
-      <FooterLinks />
-    </div>
-    <div className="footer-legal">
-      <FooterLegal />
-    </div>
+    <FooterInner />
   </div>
 );
 

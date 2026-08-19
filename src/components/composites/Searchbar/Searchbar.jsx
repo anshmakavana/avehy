@@ -9,7 +9,7 @@ const Searchbar = () => (
   <div className="searchbar">
     <Input
       type="search"
-      placeholder="Search wannatie.com"
+      placeholder="Search"
       className="searchbar_input"
     />
     <Button className="searchbar_search-btn">

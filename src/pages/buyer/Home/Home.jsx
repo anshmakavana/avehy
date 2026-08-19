@@ -1,5 +1,15 @@
-import './Home.css'
+import "./Home.css";
+import HomeInner from "../../../components/composites/HomeInner";
+import { useParams } from "react-router-dom";
 
-const Home = () => <div className='home'>home</div>
+const Home = () => {
+  const { discoverId } = useParams();
 
-export default Home
+  return (
+    <div className="home">
+      <HomeInner active={discoverId} />
+    </div>
+  );
+};
+
+export default Home;

@@ -1,21 +1,22 @@
-.navigation-discover{
-    padding: var(--space-md) 0;
+.navigation-discover {
+  padding: var(--space-md) 0;
 }
 
-.navigation-discover_title{
-    height: 2.8rem;
-    display: flex;
-    align-items: center;
-    padding: 0 var(--space-md);
+.navigation-discover_title {
+  height: 2.8rem;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-md);
 }
 
-.navigation-discover_list li a{
-    height: 2.8rem;
-    display: flex;
-    align-items: center;
-    padding: 0 var(--space-md);
+.navigation-discover_list li a {
+  height: 2.8rem;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-md);
 }
 
-.navigation-discover_list li a:hover{
-    background-color: var(--color-tertiary);
+.navigation-discover_list li a:hover,
+.navigation-discover_list li a.is-active {
+  background-color: var(--color-tertiary);
 }

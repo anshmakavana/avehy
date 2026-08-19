@@ -1,0 +1,4 @@
+.header-inner{
+    max-width: var(--content-max-width);
+    margin: auto;
+}

@@ -19,7 +19,7 @@ const Utilitybar = () => {
   return (
     <div className="utilitybar">
       <Button className="utilitybar_sidebar-opener" onClick={openSidebar}>
-        <Image src={listIcon} /> All
+        <Image src={listIcon} />
       </Button>
 
       <div className="utilitybar_navigation">

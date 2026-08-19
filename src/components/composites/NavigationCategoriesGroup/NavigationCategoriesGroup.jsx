@@ -27,7 +27,7 @@ const NavigationCategoriesGroup = ({ columnData, toggleList, isOpen }) => {
       >
         {columnData.subCategories.map((each) => (
           <li key={each.id}>
-            <Link to={`/store/categories/${each.id}`}>{each.label}</Link>
+            <Link to={`/categories/${each.id}`}>{each.label}</Link>
           </li>
         ))}
       </ul>

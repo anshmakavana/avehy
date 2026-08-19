@@ -1,5 +1,5 @@
 // SidebarTrending.jsx
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 import "./NavigationDiscover.css";
 
 const navigationDiscoverData = [
@@ -15,10 +15,6 @@ const navigationDiscoverData = [
     id: "new-releases",
     value: "New releases",
   },
-  {
-    id: "sale",
-    value: "Sale",
-  },
 ];
 
 const NavigationDiscover = () => {
@@ -28,7 +24,12 @@ const NavigationDiscover = () => {
       <ul className="navigation-discover_list">
         {navigationDiscoverData.map((each) => (
           <li key={each.id}>
-            <Link to={`store/${each.id}`}>{each.value}</Link>
+            <NavLink
+              to={`/discover/${each.id}`}
+              className={({ isActive }) => (isActive ? "is-active" : "")}
+            >
+              {each.value}
+            </NavLink>
           </li>
         ))}
       </ul>

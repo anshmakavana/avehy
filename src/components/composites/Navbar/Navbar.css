@@ -1,27 +1,12 @@
 .navbar {
-  height: 40px;
+  height: var(--navbar-height);
   display: flex;
   align-items: center;
   gap: var(--space-md);
   padding: 0 var(--space-md);
-  margin-bottom: var(--space-md);
   overflow: hidden;
 }
 
 .navbar_logo{
     margin-right: auto;
 }
-
-.navbar_links {
-  flex: 1 1 auto;
-}
-
-.navbar_actions {
-  flex: 0 0 auto;
-}
-
-@media (max-width: 768px) {
-  .navbar_links {
-    display: none;
-  }
-} 

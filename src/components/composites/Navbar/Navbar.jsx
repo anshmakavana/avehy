@@ -1,9 +1,8 @@
 // Navbar.jsx
 import "./Navbar.css";
 import Logo from "../Logo";
-import NavbarLinks from "../NavbarLinks";
+import NavbarAddress from "../../../../../../weboster/my-app/src/components/composites/NavbarAddress";
 import NavbarActions from "../NavbarActions";
-import Dropdown from "../Dropdown";
 
 const Navbar = () => {
   return (
@@ -11,12 +10,8 @@ const Navbar = () => {
       <div className="navbar_logo">
         <Logo className="logo-lg" alt="logo_black" />
       </div>
-      <div className="navbar_links">
-        <NavbarLinks />
-      </div>
-      <div className="navbar_action">
-        <NavbarActions />
-      </div>
+      <NavbarAddress />
+      <NavbarActions />
     </div>
   );
 };

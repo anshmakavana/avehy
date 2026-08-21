@@ -6,27 +6,10 @@ import chevronIcon from "@/assets/icons/chevron_icon.svg";
 import { navigationAreasData } from "../../../constants/navigations";
 import NavigationAreasList from "../NavigationAreasList";
 import NavigationAreaCategories from "../NavigationAreaCategories";
-import { useState } from "react";
+import useNavigationAreas from "../../../hooks/buyer/useNavigationAreas";
 
 const NavigationAreas = () => {
-  const [roomSelected, setRoomSelected] = useState({
-    selected: false,
-    which: "",
-  });
-
-  const handleRoomSelect = (roomName) => {
-    setRoomSelected({
-      selected: true,
-      which: roomName,
-    });
-  };
-
-  const handleGoBack = () => {
-    setRoomSelected({
-      selected: false,
-      which: "",
-    });
-  };
+  const { roomSelected, handleRoomSelect, handleGoBack } = useNavigationAreas();
 
   return (
     <div className="navigation-areas">

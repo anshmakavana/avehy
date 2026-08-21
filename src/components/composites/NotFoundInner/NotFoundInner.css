@@ -1,4 +1,13 @@
-.not-found-card {
+.not-found-inner{
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.not-found-inner_card {
   max-width: 400px;
   display: flex;
   flex-direction: column;
@@ -9,17 +18,17 @@
   box-shadow: var(--shadow-ring-md);
 }
 
-.not-found-card_msg {
+.not-found-inner_card_msg {
   display: flex;
   align-items: flex-start;
   gap: var(--space-xs);
 }
 
-.not-found-card img {
+.not-found-inner_card img {
   width: 24px;
 }
 
-.not-found-card_continue-btn {
+.not-found-inner_card_continue-btn {
   text-align: center;
   padding: var(--space-sm) var(--space-md);
   background-color: var(--color-primary);

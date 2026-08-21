@@ -1,21 +1,7 @@
 // SidebarTrending.jsx
 import { NavLink } from "react-router-dom";
 import "./NavigationDiscover.css";
-
-const navigationDiscoverData = [
-  {
-    id: "trending",
-    value: "Trending",
-  },
-  {
-    id: "hot-deals",
-    value: "Hot deals",
-  },
-  {
-    id: "new-releases",
-    value: "New releases",
-  },
-];
+import { navigationDiscoverData } from "../../../constants/navigations";
 
 const NavigationDiscover = () => {
   return (

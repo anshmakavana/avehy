@@ -3,18 +3,10 @@ import { useState } from "react";
 import "./NavigationCategories.css";
 import { navigationCategoriesData } from "../../../constants/navigations";
 import NavigationCategoriesGroup from "../NavigationCategoriesGroup";
+import useNavigationCategories from "../../../hooks/buyer/useNavigationCategories";
 
 const NavigationCategories = () => {
-  const [activeListId, setActiveListId] = useState("seating");
-
-  const handleOnToggle = (id) => {
-    if (activeListId === id) {
-      setActiveListId("");
-      return;
-    }
-    setActiveListId(id);
-  };
-
+  const {activeListId, handleToggle} = useNavigationCategories()
   return (
     <div className="navigation-categories">
       <h3 className="navigation-categories_title">
@@ -25,7 +17,7 @@ const NavigationCategories = () => {
           <NavigationCategoriesGroup
             key={each.id}
             columnData={each}
-            toggleList={handleOnToggle}
+            toggleList={handleToggle}
             isOpen={each.id === activeListId}
           />
         ))}

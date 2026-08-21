@@ -4,7 +4,7 @@ import "./Overlay.css";
 import { useUi } from "../../../context/UiContext";
 
 const Overlay = () => {
-  const { isSidebarOpen, isDropdownOpen, closeAllPanels } = useUi();
+  const { isSidebarOpen, closeAllPanels } = useUi();
 
   return createPortal(
     <div

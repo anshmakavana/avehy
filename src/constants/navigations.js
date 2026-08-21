@@ -1,5 +1,29 @@
 // =========================
-// Areas
+// NavbarActions
+// =========================
+
+import cartIcon from "@/assets/icons/cart_icon.svg";
+import profileIcon from "@/assets/icons/profile_icon.svg";
+import wishIcon from "@/assets/icons/heart_icon.svg";
+
+export const navbarActions = [
+    {
+        id: "wishlist",
+        src: wishIcon,
+    },
+    {
+        id: "cart",
+        src: cartIcon,
+    },
+    {
+        id: "profile",
+        src: profileIcon,
+    },
+];
+
+
+// =========================
+// NavigationCategories
 // =========================
 
 export const navigationCategoriesData = [
@@ -115,7 +139,7 @@ export const navigationCategoriesData = [
 
 
 // =========================
-// Areas
+// NavigationAreas
 // =========================
 
 export const navigationAreasData = [
@@ -133,9 +157,25 @@ export const navigationAreasData = [
 
 
 // =========================
-// Discover
+// NavigationDiscover
 // =========================
 
+export const navigationDiscoverData = [
+    {
+        id: "trending",
+        value: "Trending",
+    },
+    {
+        id: "hot-deals",
+        value: "Hot deals",
+    },
+    {
+        id: "new-releases",
+        value: "New releases",
+    },
+];
+
+// DiscoverFeatured
 export const featuredCarouselSlides = [
     { src: "https://placehold.co/600x400", alt: "slide 1" },
     { src: "https://placehold.co/600x400", alt: "slide 2" },

@@ -1,13 +1,9 @@
 import "./NotFound.css";
-import Logo from "@/components/composites/Logo";
-import NotFoundCard from "../../../components/composites/NotFoundCard";
+import NotFoundInner from "../../../components/composites/NotFoundInner/NotFoundInner";
 
 const NotFound = () => (
   <div className="not-found">
-    <Logo className="logo-xl" alt="named-logo_black"/>
-    <div className="not-found_card">
-      <NotFoundCard />
-    </div>
+    <NotFoundInner />
   </div>
 );
 

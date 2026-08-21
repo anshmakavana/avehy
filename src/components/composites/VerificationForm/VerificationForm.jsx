@@ -1,52 +1,61 @@
-// VerificationForm.jsx
 import { Link } from "react-router-dom";
 import Button from "@/components/primitives/Button";
 import InputGroup from "../InputGroup";
+import useVerification from "@/hooks/shared/useVerification";
+import { maskContact } from "@/utils/formatters";
 import "./VerificationForm.css";
 
-const VerificationForm = ({ value, error, onChange, onSubmit }) => (
-  <div className="verification-form">
-    <h3>Verify your contact</h3>
+const VerificationForm = () => {
+  const { otp, contact, error, loading, handleChange, handleSubmit } =
+    useVerification();
 
-    <p>
-      A one time password sent to your provided contact ****@gmail.com{" "}
-      <Link to="/auth" className="color-accent">
-        Change
-      </Link>
-    </p>
+  return (
+    <form className="verification-form" onSubmit={handleSubmit}>
+      <h3>Verify your contact</h3>
 
-    <InputGroup
-      type="text"
-      label="Enter otp"
-      placeholder=""
-      className="input-group_text"
-      value={value}
-      error={error}
-      onChange={onChange}
-    />
+      <p>
+        A one time password was sent to{" "}
+        <strong>{maskContact(contact) || "your contact"}</strong>.{" "}
+        <Link to="/auth" className="color-accent">
+          Change
+        </Link>
+      </p>
 
-    <small>
-      By verifying, you agree to wannatie's{" "}
-      <a href="" className="color-accent">
-        Terms of Use
-      </a>{" "}
-      &{" "}
-      <a href="" className="color-accent">
-        Privacy Policy
-      </a>
-      .
-    </small>
+      <InputGroup
+        type="text"
+        label="Enter OTP"
+        placeholder=""
+        className="input-group_text"
+        value={otp}
+        error={error}
+        onChange={handleChange}
+      />
 
-    <Button
-      children="Verify"
-      className="verification-form_submit-btn"
-      onClick={onSubmit}
-    />
+      <small>
+        By verifying, you agree to wannatie's{" "}
+        <a href="#" className="color-accent">
+          Terms of Use
+        </a>{" "}
+        &{" "}
+        <a href="#" className="color-accent">
+          Privacy Policy
+        </a>
+        .
+      </small>
 
-    <hr />
+      <Button
+        type="submit"
+        className="verification-form_submit-btn"
+        disabled={loading}
+      >
+        {loading ? "Verifying..." : "Verify"}
+      </Button>
 
-    <small>© 2026 wannatie.com, Ltd. or its affiliates.</small>
-  </div>
-);
+      <hr />
+
+      <small>© 2026 wannatie.com, Ltd. or its affiliates.</small>
+    </form>
+  );
+};
 
 export default VerificationForm;

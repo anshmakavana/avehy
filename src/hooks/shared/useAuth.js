@@ -1,9 +1,14 @@
 import { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import { validateContact } from '@/utils/validators'
+// import { sendOtp } from '@/services/authService'
 
 const useAuth = () => {
   const [contact, setContact] = useState('')
   const [error, setError] = useState('')
+  const [loading, setLoading] = useState(false)
+
+  const navigate = useNavigate()
 
   const handleChange = (e) => {
     setContact(e.target.value)
@@ -13,7 +18,7 @@ const useAuth = () => {
     }
   }
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault()
     const cleanedContact = contact.trim()
 
@@ -22,19 +27,32 @@ const useAuth = () => {
       return
     }
 
-    console.log('Submiting with:', cleanedContact)
+    try {
+      setLoading(true)
+      const contactType = cleanedContact.includes('@') ? 'email' : 'phone'
 
-    // await authService.sendOtp(cleanedContact) > send OTP services/authService.js
-    // navigate('/verification') > navigate to verification page
+      // 1. Call API service to send OTP
+      // await sendOtp({ contact: cleanedContact, contact_type: contactType })
+
+      // 2. Pass contact & type via route state to /verification
+      const otp = '100100'
+      navigate('/verification', {
+        state: { contact: cleanedContact, contactType, otp },
+      })
+    } catch (err) {
+      setError(err.response?.data?.error || 'Failed to send OTP. Please try again.')
+    } finally {
+      setLoading(false)
+    }
   }
 
   return {
     contact,
     error,
+    loading,
     handleChange,
     handleSubmit,
   }
 }
 
 export default useAuth
-

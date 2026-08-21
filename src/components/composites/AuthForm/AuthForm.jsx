@@ -5,7 +5,7 @@ import useAuth from "@/hooks/shared/useAuth";
 import "./AuthForm.css";
 
 const AuthForm = () => {
-  const { contact, error, handleChange, handleSubmit } = useAuth();
+  const { contact, error, loading, handleChange, handleSubmit } = useAuth();
 
   return (
     <form className="auth-form" onSubmit={handleSubmit}>
@@ -35,8 +35,8 @@ const AuthForm = () => {
         .
       </small>
 
-      <Button type="submit" className="auth-form_submit-btn">
-        Continue
+      <Button type="submit" className="auth-form_submit-btn" disabled={loading}>
+        {loading ? "Verifying..." : "Verify"}
       </Button>
 
       <hr />

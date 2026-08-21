@@ -1,10 +1,9 @@
 // FilterbarNavigationAreas.jsx
-import { Link } from "react-router-dom";
 import "./NavigationAreas.css";
 import Button from "../../primitives/Button";
 import Image from "../../primitives/Image";
 import chevronIcon from "@/assets/icons/chevron_icon.svg";
-import { navigationAreasData } from "../../../constants/navigation";
+import { navigationAreasData } from "../../../constants/navigations";
 import NavigationAreasList from "../NavigationAreasList";
 import NavigationAreaCategories from "../NavigationAreaCategories";
 import { useState } from "react";

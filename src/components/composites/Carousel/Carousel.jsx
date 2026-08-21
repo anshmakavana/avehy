@@ -1,37 +1,14 @@
 import "./Carousel.css";
-import React, { useState, useEffect } from "react";
+import React, { useEffect } from "react";
+import useCarousel from "../../../hooks/shared/useCarousel";
 import chevronIcon from "../../../assets/icons/chevron_icon.svg";
 import Button from "../../primitives/Button";
 import Image from "../../primitives/Image";
 
 export default function Carousel({ slides, autoPlay = true, interval = 3000 }) {
-  const [currentIndex, setCurrentIndex] = useState(0);
-
-  const handlePrev = () => {
-    setCurrentIndex((prevIndex) =>
-      prevIndex === 0 ? slides.length - 1 : prevIndex - 1,
-    );
-  };
-
-  const handleNext = () => {
-    setCurrentIndex((prevIndex) =>
-      prevIndex === slides.length - 1 ? 0 : prevIndex + 1,
-    );
-  };
-
-  // Automation logic using useEffect
-  useEffect(() => {
-    if (!autoPlay || !slides || slides.length === 0) return;
-
-    const timer = setInterval(() => {
-      handleNext();
-    }, interval);
-
-    // Clean up the timer when the component unmounts or dependencies change
-    return () => clearInterval(timer);
-  }, [currentIndex, autoPlay, interval, slides]);
-
-  if (!slides || slides.length === 0) return null;
+  const { currentIndex, setCurrentIndex, handlePrev, handleNext } = useCarousel(
+    { slides, autoPlay, interval },
+  );
 
   return (
     <div className="carousel">
@@ -58,7 +35,7 @@ export default function Carousel({ slides, autoPlay = true, interval = 3000 }) {
       >
         {slides.map((slide, index) => (
           <div className="carousel_track_slides" key={index}>
-            {slide}
+            <Image src={slide.src} alt={slide.alt} />
           </div>
         ))}
       </div>

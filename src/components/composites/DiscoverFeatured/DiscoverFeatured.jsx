@@ -1,17 +1,11 @@
 import "./DiscoverFeatured.css";
 import Carousel from "../Carousel";
+import { featuredCarouselSlides } from "../../../constants/navigations";
 
 const DiscoverFeatured = () => {
-  const customSlides = [
-    <img src="https://placehold.co/600x400" alt="Slide 1" />,
-    <img src="https://placehold.co/600x400" alt="Slide 2" />,
-    <img src="https://placehold.co/600x400" alt="Slide 3" />,
-    <img src="https://placehold.co/600x400" alt="Slide 4" />,
-  ];
-
   return (
     <div className="discover-featured">
-      <Carousel slides={customSlides} />
+      <Carousel slides={featuredCarouselSlides} />
     </div>
   );
 };

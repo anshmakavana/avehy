@@ -21,6 +21,6 @@ export const validateContact = (contact) => {
 }
 
 export const validateOtp = (otp) => {
-  return false
-  // check whether user entered otp is correct or not.
+  const otpRegex = /^\d{6}$/
+  return otpRegex.test(otp)
 }

@@ -7,7 +7,7 @@ import chevronIcon from "@/assets/icons/chevron_icon.svg";
 import { Link } from "react-router-dom";
 
 const FooterLinksGroup = ({ columnData }) => {
-  const { value: isOpen, toggle, setTrue: open, setFalse: close } = useToggle();
+  const { value: isOpen, toggle } = useToggle();
 
   return (
     <li className="footer-links-group">

@@ -4,21 +4,19 @@ import DiscoverTrending from "../DiscoverTrending";
 import DiscoverHotDeals from "../DiscoverHotDeals";
 import DiscoverNewReleases from "../DiscoverNewReleases";
 
+const COMPONENT_MAP = {
+  "trending": DiscoverTrending,
+  "hot-deals": DiscoverHotDeals,
+  "new-releases": DiscoverNewReleases,
+};
+
 const HomeInner = ({ active }) => {
-  const activeHome = () => {
-    switch (active) {
-      case "trending":
-        return <DiscoverTrending />;
-      case "hot-deals":
-        return <DiscoverHotDeals />;
-      case "new-releases":
-        return <DiscoverNewReleases />;
-      default:
-        return <DiscoverFeatured />;
-    }
-    console.log(active);
-  };
-  return <div className="home-inner">{activeHome()}</div>;
+  const Component = COMPONENT_MAP[active] || DiscoverFeatured;
+  return (
+    <div className="home-inner">
+      <Component />
+    </div>
+  );
 };
 
 export default HomeInner;

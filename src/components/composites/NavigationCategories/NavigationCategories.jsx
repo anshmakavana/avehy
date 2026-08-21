@@ -1,11 +1,7 @@
 // FilterbarNavigationCategories.jsx
-import { Link } from "react-router-dom";
 import { useState } from "react";
 import "./NavigationCategories.css";
-import Button from "../../primitives/Button";
-import Image from "../../primitives/Image";
-import chevronIcon from "@/assets/icons/chevron_icon.svg";
-import { navigationCategoriesData } from "../../../constants/navigation";
+import { navigationCategoriesData } from "../../../constants/navigations";
 import NavigationCategoriesGroup from "../NavigationCategoriesGroup";
 
 const NavigationCategories = () => {

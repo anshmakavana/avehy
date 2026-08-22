@@ -1,7 +1,7 @@
 import "./Drawer.css";
 
-const Drawer = () => {
-  return <div className="drawer">drawer</div>;
+const Drawer = ({ children }) => {
+  return <div className="drawer">{children}</div>;
 };
 
 export default Drawer;

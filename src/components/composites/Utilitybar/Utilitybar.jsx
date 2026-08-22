@@ -4,16 +4,18 @@ import Button from "@/components/primitives/Button";
 import listIcon from "@/assets/icons/list_icon.svg";
 import Image from "@/components/primitives/Image";
 import Searchbar from "@/components/composites/Searchbar";
-import Popup from "../Popup";
 import UtilitybarNavigation from "../UtilitybarNavigation";
-import { useUi } from "../../../context/UiContext";
+import { useUiContext } from "../../../context/UiContext";
 
 const Utilitybar = () => {
-  const { openSidebar } = useUi();
+  const { openSidebar } = useUiContext();
 
   return (
     <div className="utilitybar">
-      <Button className="utilitybar_sidebar-opener" onClick={() => openSidebar('sidebar-navigation')}>
+      <Button
+        className="utilitybar_sidebar-opener"
+        onClick={() => openSidebar("sidebar-navigation")}
+      >
         <Image src={listIcon} />
       </Button>
 

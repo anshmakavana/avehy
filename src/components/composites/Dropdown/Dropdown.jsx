@@ -5,10 +5,10 @@ import Image from "@/components/primitives/Image";
 import crossIcon from "@/assets/icons/cross_icon.svg";
 import NavigationCategories from "../NavigationCategories";
 import NavigationAreas from "../NavigationAreas";
-import { useUi } from "../../../context/UiContext";
+import { useUiContext } from "../../../context/UiContext";
 
 const Dropdown = () => {
-  const { activeDropdown, isDropdownOpen, setIsDropdownOpen } = useUi();
+  const { activeDropdown, isDropdownOpen, setIsDropdownOpen } = useUiContext();
 
   return (
     <div className={`dropdown ${isDropdownOpen ? "is-open" : ""}`}>

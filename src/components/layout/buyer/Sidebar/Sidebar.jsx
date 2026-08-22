@@ -3,11 +3,11 @@ import "./Sidebar.css";
 import Button from "../../../primitives/Button/Button";
 import Image from "@/components/primitives/Image";
 import crossIcon from "@/assets/icons/cross_icon.svg";
-import { useUi } from "../../../../context/UiContext";
+import { useUiContext } from "../../../../context/UiContext";
 import SidebarInner from "../../../composites/SidebarInner";
 
 const Sidebar = () => {
-  const { isSidebarOpen, setIsSidebarOpen } = useUi();
+  const { isSidebarOpen, setIsSidebarOpen } = useUiContext();
 
   return (
     <div className={`sidebar ${isSidebarOpen ? "is-open" : ""}`}>

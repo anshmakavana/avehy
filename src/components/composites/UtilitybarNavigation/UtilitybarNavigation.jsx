@@ -3,7 +3,7 @@ import "./UtilitybarNavigation.css";
 import Button from "../../primitives/Button";
 import Image from "../../primitives/Image";
 import chevronIcon from "@/assets/icons/chevron_icon.svg";
-import { useUi } from "../../../context/UiContext";
+import { useUiContext } from "../../../context/UiContext";
 
 const utilitybarNavigationItems = [
   { id: "categories", label: "Categories" },
@@ -11,7 +11,7 @@ const utilitybarNavigationItems = [
 ];
 
 const UtilitybarNavigation = () => {
-  const { openDropdown } = useUi();
+  const { openDropdown } = useUiContext();
 
   return (
     <ul className="utilitybar-navigation">

@@ -1,11 +1,11 @@
 // SidebarInner.jsx
 import "./SidebarInner.css";
-import { useUi } from "../../../context/UiContext";
+import { useUiContext } from "../../../context/UiContext";
 import SidebarNavigation from "../SidebarNavigation";
 import SidebarHeader from "../SidebarHeader";
 
 const SidebarInner = () => {
-  const { activeSidebar, isSidebarOpen } = useUi();
+  const { activeSidebar, isSidebarOpen } = useUiContext();
 
   return (
     <div className="sidebar-inner">

@@ -22,23 +22,29 @@ const productsSorterData = [
   },
 ];
 
-const ProductsSorter = () => {
-  const { selected, sortOrder, handleSelect, handleSortOrder } =
-    useProductSorter();
-
+const ProductsSorter = ({
+  sortBy,
+  sortByOrder,
+  handleSortBy,
+  handleSortByOrder,
+}) => {
   return (
     <div className="products-sorter">
       <h4 className="products-sorter_title">Sort by</h4>
       <div className="products-sorter_selection">
-        <select value={selected} onChange={handleSelect}>
+        <select value={sortBy} onChange={handleSortBy}>
           {productsSorterData.map((each) => (
             <option key={each.id} value={each.value}>
               {each.value}
             </option>
           ))}
         </select>
-        <Button disabled={selected === "Default"} onClick={handleSortOrder}>
-          {sortOrder === "asc" ? "Asc" : sortOrder === "desc" ? "Desc" : "---"}
+        <Button disabled={sortBy === "Default"} onClick={handleSortByOrder}>
+          {sortByOrder === "asc"
+            ? "Asc"
+            : sortByOrder === "desc"
+              ? "Desc"
+              : "---"}
         </Button>
       </div>
     </div>

@@ -7,20 +7,20 @@ import chevronIcon from "@/assets/icons/chevron_icon.svg";
 const ProductFilterGroup = ({
   columnData,
   isOpen,
+  activeFilters,
   handleToggle,
-  checkedItems,
   handleChange,
 }) => {
   const { id, label, value: options } = columnData;
 
   // Filter checked items relevant ONLY to this specific group
-  const groupCheckedCount = Object.keys(checkedItems).filter((key) =>
+  const groupCheckedCount = Object.keys(activeFilters).filter((key) =>
     key.startsWith(`${id}-`),
   ).length;
 
   const sortedValues = [...options].sort((a, b) => {
-    const aChecked = !!checkedItems[`${id}-${a.id}`];
-    const bChecked = !!checkedItems[`${id}-${b.id}`];
+    const aChecked = !!activeFilters[`${id}-${a.id}`];
+    const bChecked = !!activeFilters[`${id}-${b.id}`];
 
     if (bChecked && !aChecked) return 1;
     if (aChecked && !bChecked) return -1;
@@ -46,7 +46,7 @@ const ProductFilterGroup = ({
       <ul className={`product-filter-group_options ${isOpen ? "is-open" : ""}`}>
         {sortedValues.map((each) => {
           const itemKey = `${id}-${each.id}`;
-          const isChecked = !!checkedItems[itemKey];
+          const isChecked = !!activeFilters[itemKey];
 
           return (
             <li key={itemKey}>

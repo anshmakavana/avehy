@@ -51,10 +51,10 @@ export const UiProvider = ({ children }) => {
   );
 };
 
-export const useUi = () => {
+export const useUiContext = () => {
   const context = useContext(UiContext);
   if (!context) {
-    throw new Error("useUi must be used within a UiProvider");
+    throw new Error("useUiContext must be used within a UiProvider");
   }
   return context;
 };

@@ -2,7 +2,6 @@
 import "./ProductFilter.css";
 import Button from "@/components/primitives/Button";
 import ProductFilterGroup from "../ProductFilterGroup";
-import useProductFilter from "../../../hooks/buyer/useProductFilter";
 
 const productFilterData = [
   {
@@ -50,15 +49,13 @@ const productFilterData = [
   },
 ];
 
-const ProductFilter = () => {
-  const {
-    activeFilter,
-    checkedItems,
-    handleChange,
-    handleToggle,
-    handleReset,
-  } = useProductFilter();
-
+const ProductFilter = ({
+  activeGroup,
+  activeFilters,
+  handleReset,
+  handleToggle,
+  handleChange,
+}) => {
   return (
     <div className="product-filter">
       <div className="product-filter_header">
@@ -76,8 +73,8 @@ const ProductFilter = () => {
           <ProductFilterGroup
             key={each.id}
             columnData={each}
-            isOpen={each.id === activeFilter}
-            checkedItems={checkedItems}
+            isOpen={each.id === activeGroup}
+            activeFilters={activeFilters}
             handleToggle={handleToggle}
             handleChange={handleChange}
           />

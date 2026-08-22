@@ -1,16 +1,17 @@
 // StoreProductControl.jsx
 import ProductControl from "../ProductControl";
-import Button from "../../primitives/Button";
 import "./StoreProductControl.css";
+import { Link } from "react-router-dom";
 
 const StoreProductControl = () => {
+
   return (
     <div className="store-product-control">
       <ProductControl className="store-product-control_deks" />
 
       <div className="store-product-control_mobile">
-        <Button>Filter</Button>
-        <Button>Sort by</Button>
+        <Link>Filter</Link>
+        <Link>Sort by</Link>
       </div>
     </div>
   );

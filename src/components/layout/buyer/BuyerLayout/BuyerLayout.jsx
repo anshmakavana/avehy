@@ -8,7 +8,6 @@ import Overlay from "../../../composites/Overlay/Overlay";
 import { Outlet } from "react-router-dom";
 
 const BuyerLayout = () => {
-
   return (
     <div className="buyer-layout">
       <Header />
@@ -23,7 +22,7 @@ const BuyerLayout = () => {
 
       <Sidebar />
 
-      <Overlay/>
+      <Overlay />
     </div>
   );
 };

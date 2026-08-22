@@ -9,16 +9,11 @@ import UtilitybarNavigation from "../UtilitybarNavigation";
 import { useUi } from "../../../context/UiContext";
 
 const Utilitybar = () => {
-  const { setActiveSidebar, setIsSidebarOpen } = useUi();
-
-  const openSidebar = () => {
-    setActiveSidebar("sidebar-navigation");
-    setIsSidebarOpen(true);
-  };
+  const { openSidebar } = useUi();
 
   return (
     <div className="utilitybar">
-      <Button className="utilitybar_sidebar-opener" onClick={openSidebar}>
+      <Button className="utilitybar_sidebar-opener" onClick={() => openSidebar('sidebar-navigation')}>
         <Image src={listIcon} />
       </Button>
 

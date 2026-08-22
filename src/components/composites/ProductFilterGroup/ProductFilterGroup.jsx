@@ -1,5 +1,3 @@
-// ProductFilterGroup.jsx
-import { useState, useEffect } from "react";
 import "./ProductFilterGroup.css";
 import Button from "../../primitives/Button";
 import Image from "../../primitives/Image";
@@ -8,54 +6,25 @@ import chevronIcon from "@/assets/icons/chevron_icon.svg";
 
 const ProductFilterGroup = ({
   columnData,
-  toggleFilter,
   isOpen,
-  resetTrigger,
+  handleToggle,
+  checkedItems,
+  handleChange,
 }) => {
-  const [checkedItems, setCheckedItems] = useState({});
-  const checkedCount = Object.keys(checkedItems).length;
+  const { id, label, value: options } = columnData;
 
-  const handleOnToggle = () => {
-    const { id } = columnData;
-    toggleFilter(id);
-  };
+  // Filter checked items relevant ONLY to this specific group
+  const groupCheckedCount = Object.keys(checkedItems).filter((key) =>
+    key.startsWith(`${id}-`),
+  ).length;
 
-  const handleOnChange = (each, isChecked) => {
-    setCheckedItems((prev) => {
-      const updatedCheckedItems = {
-        ...prev,
-        [each.id]: {
-          id: each.id,
-          value: each.value,
-        },
-      };
+  const sortedValues = [...options].sort((a, b) => {
+    const aChecked = !!checkedItems[`${id}-${a.id}`];
+    const bChecked = !!checkedItems[`${id}-${b.id}`];
 
-      if (!isChecked) {
-        delete updatedCheckedItems[each.id];
-      }
-      // console.log(updatedCheckedItems)
-      return updatedCheckedItems;
-    });
-  };
-
-  useEffect(() => {
-    if (resetTrigger > 0) {
-      setCheckedItems({});
-    }
-  }, [resetTrigger]);
-
-  const sortedValues = [...columnData.value].sort((a, b) => {
-    const aChecked = !!checkedItems[a.id];
-    const bChecked = !!checkedItems[b.id];
-
-    // 1. If 'b' is checked and 'a' is not, move 'b' up
     if (bChecked && !aChecked) return 1;
-
-    // 2. If 'a' is checked and 'b' is not, move 'a' up
     if (aChecked && !bChecked) return -1;
 
-    // 3. Tie-breaker: If both are checked OR both are unchecked,
-    // sort them alphabetically (A-Z)
     return a.value.localeCompare(b.value);
   });
 
@@ -63,32 +32,39 @@ const ProductFilterGroup = ({
     <li className="product-filter-group">
       <Button
         className={`product-filter-group_title ${isOpen ? "is-open" : ""}`}
-        onClick={handleOnToggle}
+        onClick={() => handleToggle(id)}
       >
-        <p>{columnData.label}</p>
-        {checkedCount > 0 && <span>{checkedCount}</span>}
+        <p>{label}</p>
+        {groupCheckedCount > 0 && <span>{groupCheckedCount}</span>}
         <Image src={chevronIcon} />
       </Button>
+
       <div
         className={`product-filter-group_buffer ${isOpen ? "is-open" : ""}`}
-      ></div>
+      />
+
       <ul className={`product-filter-group_options ${isOpen ? "is-open" : ""}`}>
-        {sortedValues.map((each) => (
-          <li key={each.id}>
-            <InputGroup
-              type="checkbox"
-              className="input-group_checkbox"
-              label={each.value}
-              inputId={each.id}
-              checked={!!checkedItems[each.id]}
-              onChange={(e) => handleOnChange(each, e.target.checked)}
-            />
-          </li>
-        ))}
+        {sortedValues.map((each) => {
+          const itemKey = `${id}-${each.id}`;
+          const isChecked = !!checkedItems[itemKey];
+
+          return (
+            <li key={itemKey}>
+              <InputGroup
+                type="checkbox"
+                className="input-group_checkbox"
+                label={each.value}
+                checked={isChecked}
+                onChange={(e) => handleChange(id, each, e.target.checked)}
+              />
+            </li>
+          );
+        })}
       </ul>
+
       <div
         className={`product-filter-group_buffer ${isOpen ? "is-open" : ""}`}
-      ></div>
+      />
     </li>
   );
 };

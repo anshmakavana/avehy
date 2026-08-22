@@ -1,19 +1,18 @@
 // FilterOptions.jsx
-import { useState } from "react";
 import "./ProductFilter.css";
 import Button from "@/components/primitives/Button";
 import ProductFilterGroup from "../ProductFilterGroup";
+import useProductFilter from "../../../hooks/buyer/useProductFilter";
 
 const productFilterData = [
   {
     id: "prices",
     label: "Set price range",
     value: [
-      { id: 1, value: "0 - 499" },
+      { id: 1, value: "99 - 499" },
       { id: 2, value: "500 - 999" },
       { id: 3, value: "1000 - 1999" },
       { id: 4, value: "2000 - 3999" },
-      { id: 5, value: "Above 4000" },
     ],
   },
   {
@@ -52,20 +51,13 @@ const productFilterData = [
 ];
 
 const ProductFilter = () => {
-  const [activeFilter, setActiveFilter] = useState("prices");
-  const [resetTrigger, setResetTrigger] = useState(0);
-
-  const handleOnToggle = (id) => {
-    if (id === activeFilter) {
-      setActiveFilter("");
-      return;
-    }
-    setActiveFilter(id);
-  };
-
-  const handleOnReset = () => {
-    setResetTrigger((prev) => prev + 1);
-  };
+  const {
+    activeFilter,
+    checkedItems,
+    handleChange,
+    handleToggle,
+    handleReset,
+  } = useProductFilter();
 
   return (
     <div className="product-filter">
@@ -73,20 +65,21 @@ const ProductFilter = () => {
         <h4 className="product-filter_header_title">Filter products</h4>
         <Button
           className="product-filter_header_clear-btn"
-          onClick={handleOnReset}
+          onClick={handleReset}
         >
           Reset
         </Button>
       </div>
-      
+
       <ul className="product-filter_groups">
         {productFilterData.map((each) => (
           <ProductFilterGroup
             key={each.id}
             columnData={each}
-            toggleFilter={handleOnToggle}
             isOpen={each.id === activeFilter}
-            resetTrigger={resetTrigger}
+            checkedItems={checkedItems}
+            handleToggle={handleToggle}
+            handleChange={handleChange}
           />
         ))}
       </ul>

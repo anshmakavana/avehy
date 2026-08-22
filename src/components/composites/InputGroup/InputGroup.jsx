@@ -6,7 +6,6 @@ const InputGroup = ({
   type,
   className,
   label = "Label",
-  inputId,
   error,
   ...rest
 }) => {

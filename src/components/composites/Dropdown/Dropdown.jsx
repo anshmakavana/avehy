@@ -6,11 +6,9 @@ import crossIcon from "@/assets/icons/cross_icon.svg";
 import NavigationCategories from "../NavigationCategories";
 import NavigationAreas from "../NavigationAreas";
 import { useUi } from "../../../context/UiContext";
-import useDropdown from "../../../hooks/shared/useDropdown";
 
 const Dropdown = () => {
   const { activeDropdown, isDropdownOpen, setIsDropdownOpen } = useUi();
-  const { closeDropdown } = useDropdown({ isDropdownOpen, setIsDropdownOpen });
 
   return (
     <div className={`dropdown ${isDropdownOpen ? "is-open" : ""}`}>
@@ -18,7 +16,10 @@ const Dropdown = () => {
         {activeDropdown === "categories" && <NavigationCategories />}
         {activeDropdown === "areas" && <NavigationAreas />}
       </div>
-      <Button className="dropdown_close-btn" onClick={closeDropdown}>
+      <Button
+        className="dropdown_close-btn"
+        onClick={() => setIsDropdownOpen(false)}
+      >
         <Image src={crossIcon} alt="cross icon" />
       </Button>
     </div>

@@ -11,12 +11,7 @@ const utilitybarNavigationItems = [
 ];
 
 const UtilitybarNavigation = () => {
-  const { setActiveDropdown, setIsDropdownOpen } = useUi();
-
-  const openDropdown = (id) => {
-    setActiveDropdown(id);
-    setIsDropdownOpen(true);
-  };
+  const { openDropdown } = useUi();
 
   return (
     <ul className="utilitybar-navigation">

@@ -106,6 +106,45 @@ my-app/
 └── package.json
 
 ```
+my-app/
+│
+├── public/
+│
+├── src/                         ← React frontend
+│   ├── assets/
+│   ├── components/
+│   ├── hooks/
+│   ├── pages/
+│   ├── context/
+│   ├── services/                ← frontend → backend API calls
+│   ├── utils/
+│   ├── constants/
+│   ├── styles/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── router.jsx
+│
+├── server/                      ← Node/Express backend
+│   ├── config/
+│   ├── db/
+│   ├── routes/
+│   ├── controllers/
+│   ├── services/
+│   ├── middleware/
+│   ├── validators/
+│   ├── utils/
+│   ├── app.js
+│   └── server.js
+│
+├── .env
+├── .env.example
+├── vite.config.js
+├── eslint.config.js
+├── schema.sql
+├── README.md
+├── file_structure.md
+├── index.html
+└── package.json
 
 ---
 

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { validateOtp } from '@/utils/validators'
-import { verifyOtp } from '@/services/authService'
+import { verifyOtp } from '../../utils/validators'
 
 const useVerification = () => {
     const [otp, setOtp] = useState('')

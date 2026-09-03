@@ -41,8 +41,7 @@
 
   --color-text: #000000;
 
-  --color-border: rgba(43, 45, 66, 0.2);
-  --color-border-bold: rgba(43, 45, 66, 0.4);
+  --color-border: rgba(0, 0, 0, 0.2);
 
   --color-accent: #2d2dc0;
 
@@ -57,14 +56,11 @@
   --color-warning: #f59e0b;
 
   /* Shadow */
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.08);
-  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.12);
-  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.16);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.3);
 
   --shadow-ring-sm: 0 0 2px var(--color-border);
-  --shadow-ring-sm-bold: 0 0 2px rgba(43, 45, 66, 0.4);
   --shadow-ring-md: 0 0 4px var(--color-border);
-  --shadow-ring-md-bold: 0 0 4px rgba(43, 45, 66, 0.4);
   --shadow-ring-lg: 0 0 8px var(--color-border);
-  --shadow-ring-lg-bold: 0 0 8px rgba(43, 45, 66, 0.4);
 }

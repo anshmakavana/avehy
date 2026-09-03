@@ -106,35 +106,36 @@ my-app/
 └── package.json
 
 ```
+
 my-app/
 │
 ├── public/
 │
-├── src/                         ← React frontend
-│   ├── assets/
-│   ├── components/
-│   ├── hooks/
-│   ├── pages/
-│   ├── context/
-│   ├── services/                ← frontend → backend API calls
-│   ├── utils/
-│   ├── constants/
-│   ├── styles/
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── router.jsx
+├── src/ ← React frontend
+│ ├── assets/
+│ ├── components/
+│ ├── hooks/
+│ ├── pages/
+│ ├── context/
+│ ├── services/ ← frontend → backend API calls
+│ ├── utils/
+│ ├── constants/
+│ ├── styles/
+│ ├── App.jsx
+│ ├── main.jsx
+│ └── router.jsx
 │
-├── server/                      ← Node/Express backend
-│   ├── config/
-│   ├── db/
-│   ├── routes/
-│   ├── controllers/
-│   ├── services/
-│   ├── middleware/
-│   ├── validators/
-│   ├── utils/
-│   ├── app.js
-│   └── server.js
+├── server/ ← Node/Express backend
+│ ├── config/
+│ ├── db/
+│ ├── routes/
+│ ├── controllers/
+│ ├── services/
+│ ├── middleware/
+│ ├── validators/
+│ ├── utils/
+│ ├── app.js
+│ └── server.js
 │
 ├── .env
 ├── .env.example
@@ -150,13 +151,13 @@ my-app/
 
 ## Layer Responsibilities
 
-| Level | Folder                    | Rule                                           |
-| ----- | ------------------------- | ---------------------------------------------- |
-| 0     | `components/primitives/`  | No dependencies. Raw HTML + base styles only   |
-| 1     | `components/composites/`  | Built on base only. No logic, no API calls     |
-| 2     | `components/layout/`      | Static frame. Header + Footer/Sidebar + Outlet |
-| 3     | `hooks/`                  | Logic only. No JSX, no styles                  |
-| 4     | `pages/`                  | Body/content only. No Header, Footer, Sidebar  |
+| Level | Folder                   | Rule                                           |
+| ----- | ------------------------ | ---------------------------------------------- |
+| 0     | `components/primitives/` | No dependencies. Raw HTML + base styles only   |
+| 1     | `components/composites/` | Built on base only. No logic, no API calls     |
+| 2     | `components/layout/`     | Static frame. Header + Footer/Sidebar + Outlet |
+| 3     | `hooks/`                 | Logic only. No JSX, no styles                  |
+| 4     | `pages/`                 | Body/content only. No Header, Footer, Sidebar  |
 
 ---
 
@@ -512,7 +513,6 @@ Constants         →  no magic strings or numbers in code
 ```
 
 ---
-
 
 ## Vite Config — Clean Imports
 

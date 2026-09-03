@@ -181,9 +181,25 @@ export const featuredCarouselSlides = [
     { src: "https://placehold.co/600x400", alt: "slide 2" },
     { src: "https://placehold.co/600x400", alt: "slide 3" },
     { src: "https://placehold.co/600x400", alt: "slide 4" },
-
 ];
 
+export const featuredEcGrid = [
+    { src: "https://placehold.co/600x400", alt: "slide 1" },
+    { src: "https://placehold.co/600x400", alt: "slide 2" },
+    { src: "https://placehold.co/600x400", alt: "slide 3" },
+    { src: "https://placehold.co/600x400", alt: "slide 4" },
+];
+
+export const featuredEcHorScb = [
+    { src: "https://placehold.co/280x380", alt: "slide 1" },
+    { src: "https://placehold.co/280x380", alt: "slide 2" },
+    { src: "https://placehold.co/280x380", alt: "slide 3" },
+    { src: "https://placehold.co/280x380", alt: "slide 4" },
+    { src: "https://placehold.co/280x380", alt: "slide 5" },
+    { src: "https://placehold.co/280x380", alt: "slide 6" },
+    { src: "https://placehold.co/280x380", alt: "slide 7" },
+    { src: "https://placehold.co/280x380", alt: "slide 8" },
+];
 
 // =========================
 // Footer

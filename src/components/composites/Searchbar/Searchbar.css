@@ -9,7 +9,7 @@
 .searchbar_input{
     width: 180px;
     flex: 1 1 100%;
-    background-color: var(--color-tertiary);
+    background-color: var(--color-secondary);
     outline: none;
     border: none;
     border-radius: var(--radius-xs);

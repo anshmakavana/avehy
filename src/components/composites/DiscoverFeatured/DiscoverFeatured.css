@@ -1,0 +1,34 @@
+.discover-featured {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.discover-featured_ec {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: var(--space-md);
+}
+
+.discover-featured_ec_title span {
+  font: inherit;
+}
+
+.discover-featured_ec_title p {
+  font-size: var(--text-lg);
+}
+
+.discover-featured_ec_title span,
+.discover-featured_ec_title p {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.discover-featured_action{
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    font-size: var(--text-lg);
+    font-weight: 500;
+    color: var(--color-accent);
+}

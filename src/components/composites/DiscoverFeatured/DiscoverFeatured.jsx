@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import "./DiscoverFeatured.css";
 import Image from "../../primitives/Image";
 import redirectIcon from "../../../assets/icons/redirect_icon.svg";
-import Carousel from "../Carousel";
+import Carousel1 from "../carousels/Carousel1";
 import { featuredCarouselSlides } from "../../../constants/navigations";
 import Grid1 from "../grids/Grid1";
 import HorScb1 from "../hor_scbs/HorScb1";
@@ -12,7 +12,7 @@ import { featuredEcHorScb } from "../../../constants/navigations";
 const DiscoverFeatured = () => {
   return (
     <div className="discover-featured">
-      <Carousel slides={featuredCarouselSlides} />
+      <Carousel1 slides={featuredCarouselSlides} />
       <div className="discover-featured_ec">
         <div className="discover-featured_ec_title">
           <h3>

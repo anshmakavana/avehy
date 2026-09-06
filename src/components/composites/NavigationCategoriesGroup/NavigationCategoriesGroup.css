@@ -38,7 +38,7 @@
 }
 
 .navigation-categories-group_links li a:hover {
-  text-decoration: underline;
+  color: var(--color-accent);
 }
 
 @media (max-width: 768px) {

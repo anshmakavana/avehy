@@ -1,6 +1,7 @@
 import { useRef } from "react";
 import { useHorScb } from "../../../../hooks/shared/useHorSrc";
 import Image from "../../../primitives/Image";
+import chevronIcon from "@/assets/icons/chevron_icon.svg";
 import "./HorScb1.css";
 
 const HorScb1 = ({ cardsCount = 12, horScbData }) => {
@@ -30,49 +31,23 @@ const HorScb1 = ({ cardsCount = 12, horScbData }) => {
         {/* Previous Button */}
         <button
           type="button"
-          className={`hor-scb1_btn hor-scb1_btn-left ${isLeftDisabled ? "changer" : ""}`}
+          className={`hor-scb1_btn hor-scb1_btn-left ${isLeftDisabled ? "hide" : ""}`}
           onClick={scrollLeft}
           disabled={isLeftDisabled}
           aria-label="Previous card"
         >
-          <svg
-            className="icon"
-            xmlns="http://www.w3.org/2000/svg"
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="#2b2d42"
-            strokeWidth="1.2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M6.5 10L12 15.5L17.5 10" />
-          </svg>
+          <Image src={chevronIcon} alt="prev" />
         </button>
 
         {/* Next Button */}
         <button
           type="button"
-          className={`hor-scb1_btn hor-scb1_btn-right ${isRightDisabled ? "changer" : ""}`}
+          className={`hor-scb1_btn hor-scb1_btn-right ${isRightDisabled ? "hide" : ""}`}
           onClick={scrollRight}
           disabled={isRightDisabled}
           aria-label="Next card"
         >
-          <svg
-            className="icon"
-            xmlns="http://www.w3.org/2000/svg"
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="#2b2d42"
-            strokeWidth="1.2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M6.5 10L12 15.5L17.5 10" />
-          </svg>
+          <Image src={chevronIcon} alt="next" />
         </button>
       </div>
     </div>

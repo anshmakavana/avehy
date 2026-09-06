@@ -1,27 +1,26 @@
-import "./Carousel.css";
-import React, { useEffect } from "react";
-import useCarousel from "../../../hooks/shared/useCarousel";
-import chevronIcon from "../../../assets/icons/chevron_icon.svg";
-import Button from "../../primitives/Button";
-import Image from "../../primitives/Image";
+import "./Carousel1.css";
+import useCarousel from "@/hooks/shared/useCarousel";
+import chevronIcon from "@/assets/icons/chevron_icon.svg";
+import Image from "../../../primitives/Image";
+import Button from "@/components/primitives/Button";
 
-export default function Carousel({ slides, autoPlay = true, interval = 3000 }) {
+const Carousel1 = ({ slides, autoPlay = true, interval = 3000 }) => {
   const { currentIndex, setCurrentIndex, handlePrev, handleNext } = useCarousel(
     { slides, autoPlay, interval },
   );
 
   return (
-    <div className="carousel">
+    <div className="carousel1">
       {/* Navigation Buttons */}
       <Button
-        className="carousel_btn prev"
+        className="carousel1_btn prev"
         onClick={handlePrev}
         aria-label="Previous slide"
       >
         <Image src={chevronIcon} alt="prev" />
       </Button>
       <Button
-        className="carousel_btn next"
+        className="carousel1_btn next"
         onClick={handleNext}
         aria-label="Next slide"
       >
@@ -30,18 +29,18 @@ export default function Carousel({ slides, autoPlay = true, interval = 3000 }) {
 
       {/* Main Track */}
       <div
-        className="carousel_track"
+        className="carousel1_track"
         style={{ transform: `translateX(-${currentIndex * 100}%)` }}
       >
         {slides.map((slide, index) => (
-          <div className="carousel_track_slides" key={index}>
+          <div className="carousel1_track_slides" key={index}>
             <Image src={slide.src} alt={slide.alt} />
           </div>
         ))}
       </div>
 
       {/* Indicators/Dots */}
-      <div className="carousel_indicators">
+      <div className="carousel1_indicators">
         {slides.map((_, index) => (
           <Button
             key={index}
@@ -53,4 +52,6 @@ export default function Carousel({ slides, autoPlay = true, interval = 3000 }) {
       </div>
     </div>
   );
-}
+};
+
+export default Carousel1;

@@ -2,6 +2,7 @@
 import "./ProductFilter.css";
 import Button from "@/components/primitives/Button";
 import ProductFilterGroup from "../ProductFilterGroup";
+import { useProductControlContext } from "../../../context/ProductControlContext";
 
 const productFilterData = [
   {
@@ -49,13 +50,16 @@ const productFilterData = [
   },
 ];
 
-const ProductFilter = ({
-  activeGroup,
-  activeFilters,
-  handleReset,
-  handleToggle,
-  handleChange,
-}) => {
+const ProductFilter = () => {
+  const {
+    // Product filter
+    activeGroup,
+    activeFilters,
+    handleToggle,
+    handleReset,
+    handleChange,
+  } = useProductControlContext();
+
   return (
     <div className="product-filter">
       <div className="product-filter_header">

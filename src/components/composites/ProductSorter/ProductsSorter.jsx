@@ -2,6 +2,7 @@
 import useProductSorter from "../../../hooks/buyer/useProductSorter";
 import "./ProductsSorter.css";
 import Button from "@/components/primitives/Button";
+import { useProductControlContext } from "../../../context/ProductControlContext";
 
 const productsSorterData = [
   {
@@ -22,12 +23,10 @@ const productsSorterData = [
   },
 ];
 
-const ProductsSorter = ({
-  sortBy,
-  sortByOrder,
-  handleSortBy,
-  handleSortByOrder,
-}) => {
+const ProductsSorter = () => {
+  const { sortBy, sortByOrder, handleSortBy, handleSortByOrder } =
+    useProductControlContext();
+
   return (
     <div className="products-sorter">
       <h4 className="products-sorter_title">Sort by</h4>

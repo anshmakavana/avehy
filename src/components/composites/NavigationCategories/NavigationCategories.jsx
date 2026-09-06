@@ -1,5 +1,4 @@
 // FilterbarNavigationCategories.jsx
-import { useState } from "react";
 import "./NavigationCategories.css";
 import { navigationCategoriesData } from "../../../constants/navigations";
 import NavigationCategoriesGroup from "../NavigationCategoriesGroup";
@@ -22,7 +21,6 @@ const NavigationCategories = () => {
           />
         ))}
       </ul>
-    
     </div>
   );
 };

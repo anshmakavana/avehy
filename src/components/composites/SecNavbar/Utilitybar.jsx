@@ -4,7 +4,7 @@ import Button from "@/components/primitives/Button";
 import listIcon from "@/assets/icons/list_icon.svg";
 import Image from "@/components/primitives/Image";
 import Searchbar from "@/components/composites/Searchbar";
-import UtilitybarNavigation from "../UtilitybarNavigation";
+import UtilitybarNavigation from "../CategoryBarNavigation";
 import { useUiContext } from "../../../context/UiContext";
 
 const Utilitybar = () => {
@@ -19,13 +19,7 @@ const Utilitybar = () => {
         <Image src={listIcon} />
       </Button>
 
-      <div className="utilitybar_navigation">
-        <UtilitybarNavigation />
-      </div>
-
-      <div className="utilitybar_searchbar">
-        <Searchbar />
-      </div>
+      <UtilitybarNavigation />
     </div>
   );
 };

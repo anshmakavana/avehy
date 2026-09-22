@@ -1,12 +1,12 @@
 import "./HeaderInner.css";
 import Navbar from "../Navbar";
-import Utilitybar from "../Utilitybar";
+import Categorybar from "../Categorybar";
 
 const HeaderInner = () => {
   return (
     <div className="header-inner">
       <Navbar />
-      <Utilitybar />
+      <Categorybar />
     </div>
   );
 };

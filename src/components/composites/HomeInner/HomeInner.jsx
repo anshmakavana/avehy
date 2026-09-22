@@ -1,11 +1,20 @@
 import "./HomeInner.css";
 import DiscoverFeatured from "../DiscoverFeatured";
+
+// Home category pages
+
+// Home discover pages
 import DiscoverTrending from "../DiscoverTrending";
 import DiscoverHotDeals from "../DiscoverHotDeals";
 import DiscoverNewReleases from "../DiscoverNewReleases";
+import CategoryPage from "../CategoryPage";
 
 const COMPONENT_MAP = {
-  "trending": DiscoverTrending,
+  // Home category pages
+  "category-page": CategoryPage,
+
+  // Home discover pages
+  trending: DiscoverTrending,
   "hot-deals": DiscoverHotDeals,
   "new-releases": DiscoverNewReleases,
 };

@@ -1,0 +1,25 @@
+.categorybar-navigation {
+  display: flex;
+  justify-content: flex-start;
+  gap: var(--space-sm);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.categorybar-navigation li{
+  flex: 1 0 auto;
+}
+
+.categorybar-navigation li a {
+  display: inline-block;
+  padding: var(--space-xs) var(--space-sm);
+  background-color: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.categorybar-navigation li a:hover,
+.categorybar-navigation li a.is-active {
+  background-color: var(--color-tertiary);
+  border-color: var(--color-primary);
+}

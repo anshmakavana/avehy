@@ -1,7 +1,7 @@
 import "./NavbarAddress.css";
 import Button from "../../primitives/Button";
 import Image from "../../primitives/Image";
-import locationIcon from "../../../assets/icons/location_icon.svg";
+import locationIcon from '@/assets/icons/location_icon.svg'
 
 const NavbarAddress = () => {
   return (

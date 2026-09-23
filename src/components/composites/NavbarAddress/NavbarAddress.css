@@ -1,3 +1,7 @@
+.navbar-address{
+  flex-shrink: 0;
+}
+
 .navbar-address button {
   display: flex;
   align-items: center;

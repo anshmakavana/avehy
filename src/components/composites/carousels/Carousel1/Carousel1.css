@@ -13,6 +13,7 @@
 
 .carousel1_track_slides {
   min-width: 100%;
+  background-color: var(--color-quaternary);
 }
 
 .carousel1_track_slides img {

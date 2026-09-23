@@ -7,10 +7,6 @@
 }
 
 @media (max-width: 576px) {
-  .categorybar {
-    flex-wrap: wrap;
-    gap: var(--space-sm);
-  }
 
   .categorybar_sidebar-opener {
     margin-right: var(--space-xs);

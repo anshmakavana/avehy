@@ -12,6 +12,8 @@ import NotFound from "./pages/common/NotFound";
 // buyer pages
 import Home from "./pages/buyer/Home";
 import Store from "./pages/buyer/Store";
+import Category from "./pages/buyer/Category";
+import Discover from "./pages/buyer/Discover";
 
 // buyer standalone pages
 import Wishlist from "./pages/buyer/Wishlist";
@@ -28,8 +30,8 @@ const AppRouter = () => (
 
     <Route path="/" element={<BuyerLayout />}>
       <Route index element={<Home />} />
-      <Route path="category/:activeHomeId" element={<Home />} />
-      <Route path="discover/:activeHomeId" element={<Home />} />
+      <Route path="category/:activeHomeId" element={<Category />} />
+      <Route path="discover/:activeHomeId" element={<Discover />} />
     </Route>
 
     <Route path="*" element={<NotFound />} />

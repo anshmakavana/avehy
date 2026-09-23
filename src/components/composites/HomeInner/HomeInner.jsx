@@ -1,29 +1,21 @@
 import "./HomeInner.css";
-import DiscoverFeatured from "../DiscoverFeatured";
+import FeaturedPage from "../FeaturedPage";
 
-// Home category pages
+// import DiscoverTrending from "../DiscoverTrending";
+// import DiscoverHotDeals from "../DiscoverHotDeals";
+// import DiscoverNewReleases from "../DiscoverNewReleases";
 
-// Home discover pages
-import DiscoverTrending from "../DiscoverTrending";
-import DiscoverHotDeals from "../DiscoverHotDeals";
-import DiscoverNewReleases from "../DiscoverNewReleases";
-import CategoryPage from "../CategoryPage";
+// const COMPONENT_MAP = {
+//   trending: DiscoverTrending,
+//   "hot-deals": DiscoverHotDeals,
+//   "new-releases": DiscoverNewReleases,
+// };
 
-const COMPONENT_MAP = {
-  // Home category pages
-  "category-page": CategoryPage,
-
-  // Home discover pages
-  trending: DiscoverTrending,
-  "hot-deals": DiscoverHotDeals,
-  "new-releases": DiscoverNewReleases,
-};
-
-const HomeInner = ({ active }) => {
-  const Component = COMPONENT_MAP[active] || DiscoverFeatured;
+const HomeInner = () => {
+  // const Component = COMPONENT_MAP[active] || DiscoverFeatured;
   return (
     <div className="home-inner">
-      <Component />
+      <FeaturedPage />
     </div>
   );
 };

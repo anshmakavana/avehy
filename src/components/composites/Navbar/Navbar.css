@@ -6,3 +6,7 @@
   padding: 0 var(--space-md);
   overflow: hidden;
 }
+
+.navbar_logo{
+  flex-shrink: 0;
+}

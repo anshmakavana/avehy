@@ -30,9 +30,11 @@ const AppRouter = () => (
 
     <Route path="/" element={<BuyerLayout />}>
       <Route index element={<Home />} />
-      <Route path="category/:activeHomeId" element={<Category />} />
-      <Route path="discover/:activeHomeId" element={<Discover />} />
+      <Route path="category/:categoryId" element={<Category />} />
+      <Route path="discover/:discoverId" element={<Discover />} />
     </Route>
+
+    <Route path="/store" element={<Store />} />
 
     <Route path="*" element={<NotFound />} />
   </Routes>

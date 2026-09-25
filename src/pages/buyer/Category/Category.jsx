@@ -1,7 +1,15 @@
 import "./Category.css";
+import { useParams } from "react-router-dom";
+import CategoryInner from "../../../components/composites/CategoryInner/CategoryInner";
 
 const CategoryPage = () => {
-  return <div className="category">category</div>;
+  const { categoryId } = useParams();
+
+  return (
+    <div className="category">
+      <CategoryInner categoryId={categoryId} />
+    </div>
+  );
 };
 
 export default CategoryPage;

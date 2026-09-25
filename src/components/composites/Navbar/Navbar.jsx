@@ -1,8 +1,10 @@
 // Navbar.jsx
 import "./Navbar.css";
-import Logo from "../Logo";
 import { Link } from "react-router-dom";
-import NavbarNavigation from "../NavbarNavigation";
+import Logo from "../Logo";
+import NavbarAddress from "../NavbarAddress";
+import Searchbar from "../Searchbar";
+import NavbarActions from "../NavbarActions";
 
 const Navbar = () => {
   return (
@@ -10,8 +12,9 @@ const Navbar = () => {
       <Link to="/" className="navbar_logo">
         <Logo className="logo-lg" alt="logo_black" />
       </Link>
-      
-      <NavbarNavigation/>
+      <NavbarAddress />
+      <Searchbar />
+      <NavbarActions />
     </div>
   );
 };

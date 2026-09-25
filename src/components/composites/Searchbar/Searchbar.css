@@ -1,5 +1,5 @@
 .searchbar{
-    min-width: 240px;
+    min-width: 200px;
     flex: 1 1 auto;
     border: 1px solid var(--color-primary);
     border-radius: var(--radius-xs);

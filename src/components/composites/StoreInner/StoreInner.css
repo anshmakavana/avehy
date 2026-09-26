@@ -1,17 +1,22 @@
-/* .store-inner {
+.store-inner {
   max-width: var(--content-max-width);
   margin: auto;
+}
+
+.store-inner_main {
   display: flex;
-  padding: var(--space-md) 0;
+  padding: var(--space-sm) 0;
+  height: 2000px;
+  background-color: red;
 }
 
 @media (max-width: 768px) {
-  .store-inner {
+  .store-inner_main {
     flex-direction: column;
   }
-} */
+}
 
-.store-inner_header{
+/* .store-inner_header{
   position: sticky;
   top: 0;
 }
@@ -22,4 +27,4 @@
 
 .store-inner_header .navbar .navbar-address{
   display: none;
-}
+} */

@@ -1,0 +1,10 @@
+.store-product-control-mob {
+  display: flex;
+}
+
+.store-product-control-mob button{
+    flex-grow: 1;
+    padding: var(--space-sm) var(--space-md);
+    background-color: transparent;
+    border: 1px solid var(--color-border);
+}

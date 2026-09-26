@@ -1,0 +1,6 @@
+.store-product-control-desk {
+  width: 280px;
+  flex-shrink: 0;
+  background-color: var(--color-white);
+  background-color: purple;
+}

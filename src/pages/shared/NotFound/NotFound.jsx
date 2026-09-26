@@ -1,5 +1,5 @@
 import "./NotFound.css";
-import NotFoundInner from "../../../components/composites/NotFoundInner/NotFoundInner";
+import NotFoundInner from "../../../components/composites/shared/NotFoundInner/NotFoundInner";
 
 const NotFound = () => (
   <div className="not-found">

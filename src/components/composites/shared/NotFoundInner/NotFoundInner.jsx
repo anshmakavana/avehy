@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import "./NotFoundInner.css";
 import Image from "@/components/primitives/Image";
 import infoIcon from "@/assets/icons/info_icon.png";
-import Logo from "../Logo";
+import Logo from "../../Logo";
 
 const NotFoundInner = () => {
   return (

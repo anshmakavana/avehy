@@ -2,12 +2,12 @@
 import { Routes, Route } from "react-router-dom";
 
 // layouts
-import BuyerLayout from "@/components/layout/buyer/BuyerLayout";
+import HomeLayout from "@/components/layout/home/HomeLayout";
 
-// common pages
-import Auth from "@/pages/common/Auth";
-import Verification from "./pages/common/Verification";
-import NotFound from "./pages/common/NotFound";
+// shared pages
+import Auth from "@/pages/shared/Auth";
+import Verification from "./pages/shared/Verification";
+import NotFound from "./pages/shared/NotFound";
 
 // buyer pages
 import Home from "./pages/buyer/Home";
@@ -28,7 +28,7 @@ const AppRouter = () => (
     <Route path="/cart" element={<Cart />} />
     <Route path="/profile" element={<Profile />} />
 
-    <Route path="/" element={<BuyerLayout />}>
+    <Route path="/" element={<HomeLayout />}>
       <Route index element={<Home />} />
       <Route path="category/:categoryId" element={<Category />} />
       <Route path="discover/:discoverId" element={<Discover />} />

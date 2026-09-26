@@ -1,6 +1,6 @@
 // Auth.jsx
 import Logo from "@/components/composites/Logo";
-import AuthForm from "@/components/composites/AuthForm";
+import AuthForm from "@/components/composites/shared/AuthForm";
 import "./Auth.css";
 
 const Auth = () => {

@@ -1,5 +1,5 @@
-// BuyerLayout.jsx
-import "./BuyerLayout.css";
+// HomeLayout.jsx
+import "./HomeLayout.css";
 import Header from "../Header";
 import Footer from "../Footer";
 import Sidebar from "../Sidebar";
@@ -7,12 +7,12 @@ import Dropdown from "../../../composites/Dropdown";
 import Overlay from "../../../composites/Overlay/Overlay";
 import { Outlet } from "react-router-dom";
 
-const BuyerLayout = () => {
+const HomeLayout = () => {
   return (
-    <div className="buyer-layout">
+    <div className="home-layout">
       <Header />
 
-      <main className="buyer-layout_main">
+      <main className="home-layout_main">
         <Outlet />
       </main>
 
@@ -27,4 +27,4 @@ const BuyerLayout = () => {
   );
 };
 
-export default BuyerLayout;
+export default HomeLayout;

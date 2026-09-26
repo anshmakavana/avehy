@@ -12,85 +12,100 @@ my-app/
 │
 ├── src/
 │   ├── assets/
-│   │
+│   
 │   ├── components/
-│   │   ├── primitives/                    ← LEVEL 0 — no dependencies
+│   │   ├── primitives/                     ← Universal atoms (Buttons, Inputs, Images)
 │   │   │   ├── Button/
-│   │   │   |   ├── Button.jsx
-│   │   │   |   ├── Button.css
-│   │   │   |   └── index.js
+│   │   │   │   ├── Button.jsx
+│   │   │   │   ├── Button.css
+│   │   │   │   └── index.js
 │   │   │   ├── Input/
 │   │   │   └── Image/
 │   │   │
-│   │   ├── composites/                      ← LEVEL 1 — built on base only
-│   │   │   ├── ProductCard/
-|   |   |   |   ├── ProductCard.jsx
-|   │   |   |   ├── ProductCard.css
-|   │   |   |   └── index.js
-│   │   │   ├── Navbar/
-│   │   │   ├── SearchBar/
-│   │   │   ├── CartItem/
-│   │   │   ├── ReviewCard/
-│   │   │   ├── FilterChip/
-│   │   │   ├── FilterSidebar/
-│   │   │   └── PriceTag/
+│   │   ├── composites/                     ← Molecules/organisms organized by domain
+│   │   │   ├── shared/                     ← Cross-domain UI (ProductCard, PriceTag)
+│   │   │   │   ├── ProductCard/
+│   │   │   │   └── PriceTag/
+│   │   │   │
+│   │   │   ├── home/                       ← Home-specific components
+│   │   │   │   └── Hero/                   ← (e.g., Hero.jsx, Hero.css)
+│   │   │   │
+│   │   │   ├── store/                      ← Store-specific components (no prefix needed!)
+│   │   │   │   ├── Navbar/                 ← Clean name: Navbar instead of StoreNavbar
+│   │   │   │   ├── SearchBar/
+│   │   │   │   ├── CartItem/
+│   │   │   │   ├── ReviewCard/
+│   │   │   │   ├── FilterChip/
+│   │   │   │   └── FilterSidebar/
+│   │   │   │
+│   │   │   ├── seller/                     ← Seller-specific components
+│   │   │   │   └── ...
+│   │   │   │
+│   │   │   └── admin/                      ← Admin-specific components
+│   │   │       └── ...
 │   │   │
-│   │   └── layout/                  ← LEVEL 2 — static skeletons
-│   │       ├── buyer/
-│   │       │   ├── Header/
-│   │       │   ├── Footer/
-│   │       │   ├── Sidebar/
-│   │       │   └── BuyerLayout/
+│   │   └── layout/                         ← Structural skeletons mapped by role
+│   │       ├── home/
+│   │       │   ├── Header.jsx
+│   │       │   ├── Footer.jsx
+│   │       │   └── HomeLayout.jsx
+│   │       ├── store/
+│   │       │   ├── Header.jsx              ← Distinct store header
+│   │       │   ├── Sidebar.jsx
+│   │       │   └── StoreLayout.jsx
 │   │       ├── seller/
+│   │       │   └── SellerLayout.jsx
 │   │       └── admin/
-│   │
-│   ├── hooks/                       ← LEVEL 3 — logic only
+│   │           └── AdminLayout.jsx
+│   
+│   ├── hooks/                              ← Role-isolated hooks
 │   │   ├── shared/
 │   │   │   ├── useAuth.js
 │   │   │   ├── useToggle.js
 │   │   │   └── useVerification.js
-│   │   ├── buyer/
+│   │   ├── store/
 │   │   ├── seller/
 │   │   └── admin/
-│   │
-│   ├── pages/                       ← LEVEL 4 — dynamic body/content
+│   
+│   ├── pages/                              ← Role-isolated pages
 │   │   ├── common/
-|   |   |   ├── Auth/
-│   │   |   ├── Verification/
-│   │   |   └── NotFound/
+│   │   │   ├── Auth/
+│   │   │   ├── Verification/
+│   │   │   └── NotFound/
+│   │   ├── home/
+│   │   ├── store/
 │   │   ├── seller/
-│   │   ├── admin/
-│   │   └── buyer/
-│   │
+│   │   └── admin/
+│   
 │   ├── context/
-│   │   ├── AppStateProvider.jsx/
-│   │   ├── index.js/
-│   │   └── UiContext.jsx/
-│   │
+│   │   ├── AppStateProvider.jsx
+│   │   ├── index.js
+│   │   └── UiContext.jsx
+│   
 │   ├── services/
 │   │   ├── api.js
 │   │   ├── authService.js
 │   │   ├── productService.js
 │   │   ├── orderService.js
 │   │   └── uploadService.js
-│   │
+│   
 │   ├── utils/
 │   │   ├── formatters.js
 │   │   └── validators.js
-│   │
+│   
 │   ├── constants/
 │   │   ├── navigations.js
 │   │   ├── routes.js
 │   │   ├── categories.js
 │   │   └── config.js
-│   │
+│   
 │   ├── styles/
 │   │   ├── variables.css
 │   │   ├── reset.css
 │   │   ├── typography.css
 │   │   ├── utilities.css
 │   │   └── global.css
-│   │
+│   
 │   ├── App.jsx
 │   ├── main.jsx
 │   └── router.jsx

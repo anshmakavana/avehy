@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import Button from "@/components/primitives/Button";
-import InputGroup from "../InputGroup";
+import InputGroup from "../../InputGroup";
 import useVerification from "@/hooks/shared/useVerification";
 import { maskContact } from "@/utils/formatters";
 import "./VerificationForm.css";

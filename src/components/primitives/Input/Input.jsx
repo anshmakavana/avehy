@@ -1,6 +1,4 @@
-import "./Input.css";
-
-const Input = ({ type, placeholder='', className, ...rest }) => (
+const Input = ({ type, placeholder = "", className, ...rest }) => (
   <input
     type={type}
     placeholder={placeholder}

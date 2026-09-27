@@ -3,6 +3,7 @@
 @import "./reset.css"; /* 2nd — clean slate */
 @import "./typography.css"; /* 3rd — text rules */
 @import "./utilities.css"; /* 4th — reusable classes */
+@import "tailwindcss";
 
 html {
   scroll-behavior: smooth;

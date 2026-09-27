@@ -1,4 +1,9 @@
-const Button = ({ type = "button", children='', className = "", ...props }) => {
+const Button = ({
+  type = "button",
+  children = "",
+  className = "",
+  ...props
+}) => {
   return (
     <button type={type} className={className} {...props}>
       {children}

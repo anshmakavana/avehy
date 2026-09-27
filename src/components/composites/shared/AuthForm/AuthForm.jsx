@@ -1,6 +1,6 @@
 // AuthForm.jsx
 import Button from "@/components/primitives/Button";
-import InputGroup from "../../InputGroup";
+import InputGroup from "../InputGroup";
 import useAuth from "@/hooks/shared/useAuth";
 import "./AuthForm.css";
 

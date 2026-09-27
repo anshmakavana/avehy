@@ -1,15 +1,13 @@
 // Auth.jsx
-import Logo from "@/components/composites/Logo";
+import Logo from "@/components/composites/shared/Logo";
 import AuthForm from "@/components/composites/shared/AuthForm";
 import "./Auth.css";
 
 const Auth = () => {
-
   return (
     <div className="auth">
-      <Logo className='logo-xl' alt='named-logo_black'/>
-      
-      <AuthForm/>
+      <Logo className="logo-xl" alt="named-logo_black" />
+      <AuthForm />
     </div>
   );
 };

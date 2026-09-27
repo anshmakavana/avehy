@@ -1,5 +1,5 @@
 // Verification.jsx
-import Logo from "@/components/composites/Logo";
+import Logo from "../../../components/composites/shared/Logo";
 import VerificationForm from "@/components/composites/shared/VerificationForm";
 import useVerification from "@/hooks/shared/useVerification";
 import "./Verification.css";

@@ -2,5 +2,4 @@
     position: sticky;
     top: 0;
     box-shadow: var(--shadow-sm);
-    z-index: 50;
 }

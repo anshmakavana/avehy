@@ -1,0 +1,14 @@
+.store-inner {
+  height: 2000px;
+  display: flex;
+  padding: var(--space-sm) 0;
+  max-width: var(--content-max-width);
+  margin: auto;
+  background-color: red;
+}
+
+@media (max-width: 768px) {
+  .store-inner_main {
+    flex-direction: column;
+  }
+}

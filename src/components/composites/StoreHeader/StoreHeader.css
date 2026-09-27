@@ -1,7 +1,0 @@
-.store-header {
-  position: sticky;
-  top: 0;
-  background-color: white;
-  box-shadow: var(--shadow-sm);
-  z-index: 100;
-}

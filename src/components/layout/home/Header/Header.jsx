@@ -1,11 +1,13 @@
 // Header.jsx
 import "./Header.css";
-import HeaderInner from "../../../composites/HeaderInner";
+import Navbar from "@/components/composites/home/Navbar";
+import Categorybar from "@/components/composites/home/Categorybar";
 
 const Header = () => {
   return (
     <div className="header">
-      <HeaderInner />
+      <Navbar />
+      <Categorybar />
     </div>
   );
 };

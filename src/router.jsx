@@ -3,22 +3,22 @@ import { Routes, Route } from "react-router-dom";
 
 // layouts
 import HomeLayout from "@/components/layout/home/HomeLayout";
+import StoreLayout from "@/components/layout/store/StoreLayout";
 
 // shared pages
 import Auth from "@/pages/shared/Auth";
-import Verification from "./pages/shared/Verification";
-import NotFound from "./pages/shared/NotFound";
+import Verification from "@/pages/shared/Verification";
+import NotFound from "@/pages/shared/NotFound";
 
 // buyer pages
-import Home from "./pages/buyer/Home";
-import Store from "./pages/buyer/Store";
-import Category from "./pages/buyer/Category";
-import Discover from "./pages/buyer/Discover";
-
-// buyer standalone pages
-import Wishlist from "./pages/buyer/Wishlist";
-import Cart from "./pages/buyer/Cart";
-import Profile from "./pages/buyer/Profile";
+import Home from "@/pages/home/Home";
+import Category from "@/pages/home/Category";
+import Discover from "@/pages/home/Discover";
+import Store from "@/pages/store/Store";
+import Product from "@/pages/store/Product";
+import Wishlist from "@/pages/store/Wishlist";
+import Cart from "@/pages/store/Cart";
+import Profile from "@/pages/store/Profile";
 
 const AppRouter = () => (
   <Routes>
@@ -34,7 +34,10 @@ const AppRouter = () => (
       <Route path="discover/:discoverId" element={<Discover />} />
     </Route>
 
-    <Route path="/store" element={<Store />} />
+    <Route path="/store" element={<StoreLayout />}>
+      <Route index element={<Store />} />
+      <Route path="product/:productId" element={<Product />} />
+    </Route>
 
     <Route path="*" element={<NotFound />} />
   </Routes>

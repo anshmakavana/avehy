@@ -1,16 +1,18 @@
 // NavbarActions.jsx
-import "./NavbarActions.css";
 import { Link } from "react-router-dom";
 import { navbarActions } from "../../../../constants/navigations";
 import Image from "../../../primitives/Image";
 
 const NavbarActions = () => {
   return (
-    <div className="navbar-actions">
-      <ul className="navbar-actions_list">
+    <div className="flex-[0_0_auto] flex items-center gap-4">
+      <ul className="flex items-center gap-4">
         {navbarActions.map((each) => (
           <li key={each.id}>
-            <Link to={`/${each.id}`}>
+            <Link
+              to={`/${each.id}`}
+              className="flex p-1 rounded-sm bg-transparent border border-solid border-transparent hover:bg-secondary hover:border-border"
+            >
               <Image src={each.src} alt={each.id} />
             </Link>
           </li>

@@ -1,4 +1,4 @@
-.categorybar-navigation {
+/* .categorybar-navigation {
   display: flex;
   justify-content: flex-start;
   gap: var(--space-sm);
@@ -22,4 +22,4 @@
 .categorybar-navigation li a.is-active {
   background-color: var(--color-tertiary);
   border-color: var(--color-primary);
-}
+} */

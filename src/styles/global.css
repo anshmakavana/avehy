@@ -1,9 +1,30 @@
 /* global.css */
-@import "./variables.css"; /* 1st — tokens loaded first */
-@import "./reset.css"; /* 2nd — clean slate */
-@import "./typography.css"; /* 3rd — text rules */
-@import "./utilities.css"; /* 4th — reusable classes */
 @import "tailwindcss";
+@import "./reset.css";     /* 1st – clean slate */
+@import "./typography.css"; /* 2nd – text rules */
+
+@theme {
+  /* Colors */
+  --color-primary: #2b2d42;
+  --color-secondary: #edf6f9;
+  --color-tertiary: #e0e8eb;
+  --color-accent: #2d2dc0;
+  --color-border: rgba(0, 0, 0, 0.2);
+  --color-body: #ffffff; /* Add your body background color here if missing */
+
+  /* Typography */
+  --font-primary: "Inter", sans-serif;
+  --font-secondary: "League Spartan", sans-serif;
+
+   /* Shadow */
+  /* --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.3);
+
+  --shadow-ring-sm: 0 0 2px var(--color-border);
+  --shadow-ring-md: 0 0 4px var(--color-border);
+  --shadow-ring-lg: 0 0 8px var(--color-border); */
+}
 
 html {
   scroll-behavior: smooth;
@@ -12,13 +33,10 @@ html {
 body {
   margin: 0;
   min-width: 360px;
-
   background-color: var(--color-body);
-  color: var(--color-text);
-
+  color: var(--color-primary);
   font-family: var(--font-primary);
   line-height: 1.5;
-
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }

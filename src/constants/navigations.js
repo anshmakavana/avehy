@@ -175,6 +175,21 @@ export const navigationDiscoverData = [
     },
 ];
 
+export const navigationHelpSettingsData = [
+    {
+        id: "your-account",
+        value: "Your Account",
+    },
+    {
+        id: "customer-service",
+        value: "Customer Service",
+    },
+    {
+        id: "sign-in",
+        value: "Sign in",
+    },
+];
+
 // DiscoverFeatured
 export const featuredCarouselSlides = [
     { src: "https://placehold.co/600x400", alt: "slide 1" },

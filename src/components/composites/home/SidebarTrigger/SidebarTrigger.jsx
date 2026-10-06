@@ -1,4 +1,3 @@
-import "./SidebarTrigger.css";
 import Button from "@/components/primitives/Button";
 import listIcon from "@/assets/icons/list_icon.svg";
 import Image from "@/components/primitives/Image";
@@ -9,10 +8,10 @@ const SidebarTrigger = () => {
 
   return (
     <Button
-      className="sidebar-trigger"
+      className="shrink-0 bg-primary p-1 rounded-sm"
       onClick={() => openSidebar("sidebar-navigation")}
     >
-      <Image src={listIcon} />
+      <Image src={listIcon}/>
     </Button>
   );
 };

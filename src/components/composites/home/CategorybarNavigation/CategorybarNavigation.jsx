@@ -16,12 +16,18 @@ const categorybarNavigationData = [
 
 const CategorybarNavigation = () => {
   return (
-    <ul className="categorybar-navigation">
+    <ul className="flex gap-3 overflow-auto scrollbar-none">
       {categorybarNavigationData.map((each) => (
-        <li key={each.id}>
+        <li key={each.id} className="flex shrink-0">
           <NavLink
             to={`/category/${each.id}`}
-            className={({ isActive }) => (isActive ? "is-active" : "")}
+            className={({ isActive }) =>
+              `py-1 px-2 border rounded-sm ${
+                isActive
+                  ? "border-border bg-secondary font-medium"
+                  : "border-transparent hover:border-border"
+              }`
+            }
           >
             {each.label}
           </NavLink>

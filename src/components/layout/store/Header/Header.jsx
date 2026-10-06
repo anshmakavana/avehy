@@ -4,7 +4,7 @@ import StoreProductControlMob from "@/components/composites/store/StoreProductCo
 
 const Header = () => {
   return (
-    <div className="header">
+    <div className="sticky top-0 bg-white">
       <Navbar />
       <StoreProductControlMob />
     </div>

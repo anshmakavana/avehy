@@ -1,11 +1,13 @@
 // SidebarNavigation.jsx
 import NavigationDiscover from "../NavigationDiscover";
-import "./SidebarNavigation.css";
+import NavigationHelpSettings from "../NavigationHelpSettings/NavigationHelpSettings";
 
 const SidebarNavigation = () => {
   return (
-    <div className="sidebar-navigation">
+    <div>
       <NavigationDiscover />
+      <hr />
+      <NavigationHelpSettings />
       <hr />
     </div>
   );

@@ -1,4 +1,3 @@
-import "./FeaturedInner.css";
 import { Link } from "react-router-dom";
 import Image from "@/components/primitives/Image";
 import redirectIcon from "@/assets/icons/redirect_icon.svg";
@@ -11,13 +10,11 @@ import { featuredEcHorScb } from "@/constants/navigations";
 
 const FeaturedInner = () => {
   return (
-    <div className="featured-inner">
+    <div className="flex flex-col gap-4">
       <Carousel1 slides={featuredCarouselSlides} />
-      <div className="featured-inner_ec">
-        <div className="featured-inner_ec_title">
-          <h3>
-            Everyone <span>Can</span>
-          </h3>
+      <div className="flex flex-col gap-2">
+        <div>
+          <h3 className="font-bold text-lg">Everyone Can</h3>
           <p>Sit in comfort and style</p>
         </div>
         <Grid1 gridData={featuredEcGrid} />

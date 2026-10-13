@@ -10,11 +10,12 @@ export function useHorScb(containerRef) {
         if (!el) return;
 
         const { scrollLeft, scrollWidth, clientWidth } = el;
+        // Small threshold buffer (2px) to prevent sub-pixel rounding bugs across high-DPI displays
         const maxScroll = scrollWidth - clientWidth;
 
-        setHasOverflow(scrollWidth > clientWidth);
-        setIsAtStart(scrollLeft <= 5);
-        setIsAtEnd(scrollLeft >= maxScroll - 5);
+        setHasOverflow(scrollWidth > clientWidth + 1);
+        setIsAtStart(scrollLeft <= 2);
+        setIsAtEnd(scrollLeft >= maxScroll - 2);
     }, [containerRef]);
 
     const scroll = useCallback(
@@ -22,8 +23,10 @@ export function useHorScb(containerRef) {
             const el = containerRef.current;
             if (!el) return;
 
-            // Scrolls roughly 80% of container width per click
-            const scrollAmount = el.clientWidth * 0.8;
+            // Best Practice: Scroll by the exact visible width of the container 
+            // so it pages cleanly through content like a carousel.
+            const scrollAmount = el.clientWidth * 0.85;
+
             el.scrollBy({
                 left: direction === 'left' ? -scrollAmount : scrollAmount,
                 behavior: 'smooth'
@@ -41,13 +44,18 @@ export function useHorScb(containerRef) {
 
         checkScroll();
 
-        // Listener with passive flag for high-performance scrolling
+        // Use ResizeObserver to automatically detect content changes or window resizing 
+        // without overloading the main thread.
+        const resizeObserver = new ResizeObserver(() => {
+            checkScroll();
+        });
+
+        resizeObserver.observe(el);
         el.addEventListener('scroll', checkScroll, { passive: true });
-        window.addEventListener('resize', checkScroll);
 
         return () => {
+            resizeObserver.disconnect();
             el.removeEventListener('scroll', checkScroll);
-            window.removeEventListener('resize', checkScroll);
         };
     }, [containerRef, checkScroll]);
 

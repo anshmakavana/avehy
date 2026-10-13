@@ -1,7 +1,5 @@
-import "./DiscoverInner.css";
-
 const DiscoverInner = ({ discoverId }) => {
-  return <div className="discover-inner">{discoverId}</div>;
+  return <div className="h-screen">{discoverId}</div>;
 };
 
 export default DiscoverInner;

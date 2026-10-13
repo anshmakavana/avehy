@@ -1,5 +1,4 @@
-import "./Home.css";
-import HomeInner from "@/components/composites/home/HomeInner";
+import HomeInner from "@/components/composites/home/IndexInner";
 
 const Home = () => {
   return (

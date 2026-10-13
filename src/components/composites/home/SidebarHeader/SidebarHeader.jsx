@@ -1,6 +1,5 @@
 // SidebarHeader.jsx
 import { Link } from "react-router-dom";
-import "./SidebarHeader.css";
 import Logo from "@/components/composites/shared/Logo";
 
 const SidebarHeader = () => (

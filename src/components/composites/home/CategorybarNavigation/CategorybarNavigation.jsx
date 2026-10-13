@@ -1,5 +1,4 @@
 // CategorybarNavigation.jsx
-import "./CategorybarNavigation.css";
 import { NavLink } from "react-router-dom";
 
 const categorybarNavigationData = [

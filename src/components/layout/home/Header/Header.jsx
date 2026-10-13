@@ -1,5 +1,4 @@
-import { useEffect, useRef } from "react";
-import "./Header.css";
+import { useEffect, useRef, useState } from "react";
 import Navbar from "@/components/composites/home/Navbar";
 import Categorybar from "@/components/composites/home/Categorybar";
 import Searchbar from "@/components/composites/shared/Searchbar";
@@ -7,47 +6,29 @@ import useScrollDirection from "@/hooks/shared/useScrollDirection";
 
 const Header = () => {
   const direction = useScrollDirection();
-  const headerRef = useRef(null);
   const navRef = useRef(null);
+  const [navHeight, setNavHeight] = useState(0);
 
   useEffect(() => {
-    const header = headerRef.current;
-    const nav = navRef.current;
-    if (!header || !nav) return;
-
-    let timer;
-    const ro = new ResizeObserver(() => {
-      header.style.setProperty("--nav-h", `${nav.offsetHeight}px`);
-
-      // no transition while the size is changing
-      header.dataset.resizing = "true";
-      clearTimeout(timer);
-      timer = setTimeout(() => delete header.dataset.resizing, 150);
-    });
-
-    ro.observe(nav);
-    return () => {
-      ro.disconnect();
-      clearTimeout(timer);
-    };
+    const el = navRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => setNavHeight(el.offsetHeight));
+    ro.observe(el);
+    return () => ro.disconnect();
   }, []);
 
   return (
     <header
-      ref={headerRef}
-      className="sticky top-0 z-50 bg-white shadow-sm transition-transform duration-300 data-[resizing=true]:transition-none"
+      className="sticky top-0 z-50 bg-white shadow-sm transition-transform duration-300"
       style={{
-        transform:
-          direction === "down"
-            ? "translateY(calc(var(--nav-h, 0px) * -1))"
-            : "none",
+        transform: `translateY(${direction === "down" ? -navHeight : 0}px)`,
       }}
     >
-      <div ref={navRef}>
+      <div ref={navRef} className="max-w-5xl m-auto pt-2 px-4">
         <Navbar />
       </div>
 
-      <div className="max-w-5xl m-auto px-4">
+      <div className="max-w-5xl m-auto pt-2 px-4">
         <Searchbar />
         <Categorybar />
       </div>

@@ -11,7 +11,7 @@ import Verification from "@/pages/shared/Verification";
 import NotFound from "@/pages/shared/NotFound";
 
 // buyer pages
-import Home from "@/pages/home/Home";
+import Home from "@/pages/home/Index";
 import Category from "@/pages/home/Category";
 import Discover from "@/pages/home/Discover";
 import Store from "@/pages/store/Store";

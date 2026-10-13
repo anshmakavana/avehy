@@ -9,10 +9,10 @@ import { Outlet } from "react-router-dom";
 
 const HomeLayout = () => {
   return (
-    <div className="home-layout">
+    <div>
       <Header />
 
-      <main className="home-layout_main">
+      <main className="max-w-5xl m-auto py-2 px-4">
         <Outlet />
       </main>
 

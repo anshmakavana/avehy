@@ -1,11 +1,11 @@
-import HomeInner from "@/components/composites/home/IndexInner";
+import IndexInner from "@/components/composites/home/IndexInner";
 
-const Home = () => {
+const Index = () => {
   return (
-    <div className="home">
-      <HomeInner />
+    <div>
+      <IndexInner />
     </div>
   );
 };
 
-export default Home;
+export default Index;

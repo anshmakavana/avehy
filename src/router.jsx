@@ -1,5 +1,6 @@
 // router.jsx
 import { Routes, Route } from "react-router-dom";
+import useScrollToTop from "@/hooks/shared/useScrollToTop";
 
 // layouts
 import HomeLayout from "@/components/layout/home/HomeLayout";
@@ -20,27 +21,31 @@ import Wishlist from "@/pages/store/Wishlist";
 import Cart from "@/pages/store/Cart";
 import Profile from "@/pages/store/Profile";
 
-const AppRouter = () => (
-  <Routes>
-    <Route path="/auth" element={<Auth />} />
-    <Route path="/verification" element={<Verification />} />
-    <Route path="/wishlist" element={<Wishlist />} />
-    <Route path="/cart" element={<Cart />} />
-    <Route path="/profile" element={<Profile />} />
+const AppRouter = () => {
+  useScrollToTop();
 
-    <Route path="/" element={<HomeLayout />}>
-      <Route index element={<Home />} />
-      <Route path="category/:categoryId" element={<Category />} />
-      <Route path="discover/:discoverId" element={<Discover />} />
-    </Route>
+  return (
+    <Routes>
+      <Route path="/auth" element={<Auth />} />
+      <Route path="/verification" element={<Verification />} />
+      <Route path="/wishlist" element={<Wishlist />} />
+      <Route path="/cart" element={<Cart />} />
+      <Route path="/profile" element={<Profile />} />
 
-    <Route path="/store" element={<StoreLayout />}>
-      <Route index element={<Store />} />
-      <Route path="product/:productId" element={<Product />} />
-    </Route>
+      <Route path="/" element={<HomeLayout />}>
+        <Route index element={<Home />} />
+        <Route path="category/:categoryId" element={<Category />} />
+        <Route path="discover/:discoverId" element={<Discover />} />
+      </Route>
 
-    <Route path="*" element={<NotFound />} />
-  </Routes>
-);
+      <Route path="/store" element={<StoreLayout />}>
+        <Route index element={<Store />} />
+        <Route path="product/:productId" element={<Product />} />
+      </Route>
+
+      <Route path="*" element={<NotFound />} />
+    </Routes>
+  );
+};
 
 export default AppRouter;

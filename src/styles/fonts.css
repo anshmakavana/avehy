@@ -14,20 +14,3 @@
   font-style: normal;
   font-display: swap;
 }
-
-p,
-span,
-a {
-  font-size: var(--text-md);
-  font-weight: 400;
-}
-
-small {
-  font-size: var(--text-sm);
-  font-weight: 400;
-}
-
-label {
-  font-size: var(--text-md);
-  font-weight: 500;
-}

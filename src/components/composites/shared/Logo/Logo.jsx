@@ -1,19 +1,21 @@
 import "./Logo.css";
 import Image from "@/components/primitives/Image";
-import logoBlack from "@/assets/others/logos/wannatie_logo_black.png";
-import logoWhite from "@/assets/others/logos/wannatie_logo_white.png";
-import namedLogoBlack from "@/assets/others/logos/wannatie_named_logo_black.png";
-import namedLogoWhite from "@/assets/others/logos/wannatie_named_logo_white.png";
+import logoDark from "@/assets/others/logos/avehy_dark.png";
+import logoLight from "@/assets/others/logos/avehy_light.png";
+import namedLogoDark from "@/assets/others/logos/avehy_dark.png";
+import namedLogoLight from "@/assets/others/logos/avehy_light.png";
 
 const Logo = ({ className, alt }) => (
-  <div className={`logo ${className}`}>
+  <div className={className}>
     <Image
       src={
-        alt === "logo_black"
-          ? logoBlack
-          : alt === "logo_white"
-            ? logoWhite
-            : (alt === "named-logo_black" ? namedLogoBlack : namedLogoWhite)
+        alt === "logo_dark"
+          ? logoDark
+          : alt === "logo_light"
+            ? logoLight
+            : alt === "named-logo_dark"
+              ? namedLogoDark
+              : namedLogoLight
       }
       alt={alt}
     />

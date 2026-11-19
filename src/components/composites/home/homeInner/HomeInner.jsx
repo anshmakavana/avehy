@@ -8,7 +8,7 @@ import { featuredCarouselSlides } from "@/constants/navigations";
 import { featuredEcGrid } from "@/constants/navigations";
 import { featuredEcHorScb } from "@/constants/navigations";
 
-const FeaturedInner = () => {
+const HomeInner = () => {
   return (
     <div className="flex flex-col gap-4">
       <Carousel1 slides={featuredCarouselSlides} />
@@ -28,4 +28,4 @@ const FeaturedInner = () => {
   );
 };
 
-export default FeaturedInner;
+export default HomeInner;

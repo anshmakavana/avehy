@@ -12,7 +12,7 @@ my-app/
 │
 ├── src/
 │   ├── assets/
-│   
+│   |
 │   ├── components/
 │   │   ├── primitives/                     ← Universal atoms (Buttons, Inputs, Images)
 │   │   │   ├── Button/
@@ -37,12 +37,7 @@ my-app/
 │   │   │   │   ├── ReviewCard/
 │   │   │   │   ├── FilterChip/
 │   │   │   │   └── FilterSidebar/
-│   │   │   │
-│   │   │   ├── seller/                     ← Seller-specific components
-│   │   │   │   └── ...
-│   │   │   │
-│   │   │   └── admin/                      ← Admin-specific components
-│   │   │       └── ...
+│   │   │
 │   │   │
 │   │   └── layout/                         ← Structural skeletons mapped by role
 │   │       ├── home/
@@ -53,59 +48,53 @@ my-app/
 │   │       │   ├── Header.jsx              ← Distinct store header
 │   │       │   ├── Sidebar.jsx
 │   │       │   └── StoreLayout.jsx
-│   │       ├── seller/
-│   │       │   └── SellerLayout.jsx
-│   │       └── admin/
-│   │           └── AdminLayout.jsx
-│   
+|   |       └── shared/
+│   |
 │   ├── hooks/                              ← Role-isolated hooks
 │   │   ├── shared/
 │   │   │   ├── useAuth.js
 │   │   │   ├── useToggle.js
 │   │   │   └── useVerification.js
 │   │   ├── store/
-│   │   ├── seller/
-│   │   └── admin/
-│   
+│   │   └── home/
+│   |
 │   ├── pages/                              ← Role-isolated pages
-│   │   ├── common/
+│   │   ├── shared/
 │   │   │   ├── Auth/
 │   │   │   ├── Verification/
 │   │   │   └── NotFound/
 │   │   ├── home/
 │   │   ├── store/
-│   │   ├── seller/
-│   │   └── admin/
-│   
+│   |
 │   ├── context/
 │   │   ├── AppStateProvider.jsx
 │   │   ├── index.js
 │   │   └── UiContext.jsx
-│   
+│   |
 │   ├── services/
 │   │   ├── api.js
 │   │   ├── authService.js
 │   │   ├── productService.js
 │   │   ├── orderService.js
 │   │   └── uploadService.js
-│   
+│   |
 │   ├── utils/
 │   │   ├── formatters.js
 │   │   └── validators.js
-│   
+│   |
 │   ├── constants/
 │   │   ├── navigations.js
 │   │   ├── routes.js
 │   │   ├── categories.js
 │   │   └── config.js
-│   
+│   |
 │   ├── styles/
 │   │   ├── variables.css
 │   │   ├── reset.css
 │   │   ├── typography.css
 │   │   ├── utilities.css
 │   │   └── global.css
-│   
+│   |
 │   ├── App.jsx
 │   ├── main.jsx
 │   └── router.jsx

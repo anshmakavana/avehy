@@ -6,9 +6,9 @@ import NavbarActions from "@/components/composites/shared/NavbarActions";
 
 const Navbar = () => {
   return (
-    <div className="flex  gap-4">
+    <div className="flex gap-4">
       <Link to="/" className="shrink-0 flex items-center mr-auto">
-        <Logo className="logo-lg" alt="logo_black" />
+        <Logo className="h-8 w-8" alt="logo_dark" />
       </Link>
       <NavbarAddress />
       <NavbarActions />

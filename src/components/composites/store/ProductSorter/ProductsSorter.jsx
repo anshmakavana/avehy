@@ -1,5 +1,4 @@
 // ProductsSorter.jsx
-import useProductSorter from "../../../../hooks/buyer/useProductSorter";
 import "./ProductsSorter.css";
 import Button from "@/components/primitives/Button";
 import { useProductControlContext } from "../../../../context/ProductControlContext";

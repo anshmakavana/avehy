@@ -9,6 +9,10 @@
   --color-accent: #2d2dc0;
   --color-border: rgba(0, 0, 0, 0.2);
 
+  --shadow-ring-sm: 0 0 2px rgba(0, 0, 0, 0.2);
+  --shadow-ring-md: 0 0 4px rgba(0, 0, 0, 0.2);
+  --shadow-ring-lg: 0 0 8px rgba(0, 0, 0, 0.2);
+
   /* Typography: --font-sans is Tailwind's default family, so Inter
      applies app-wide with no body rule. Use `font-secondary` for headings. */
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;

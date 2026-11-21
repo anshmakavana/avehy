@@ -1,6 +1,6 @@
 // context/ProductControlContext.jsx
 import { createContext, useContext } from "react";
-import useProductControl from "@/hooks/buyer/useProductControl";
+import useProductControl from "@/hooks/store/useProductControl";
 
 const ProductControlContext = createContext(null);
 

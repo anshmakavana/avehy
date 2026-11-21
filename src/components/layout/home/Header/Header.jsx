@@ -10,7 +10,7 @@ const Header = () => {
   return (
     <header
       ref={headerRef}
-      className={`sticky top-0 z-50 bg-white shadow-sm transition-transform duration-300 motion-reduce:transition-none has-[a:focus-visible,button:focus-visible]:translate-y-0 ${
+      className={`sticky top-0 z-50 bg-white shadow-ring-sm transition-transform duration-300 motion-reduce:transition-none has-[a:focus-visible,button:focus-visible]:translate-y-0 ${
         hidden ? "-translate-y-(--hide-offset)" : "translate-y-0"
       }`}
     >

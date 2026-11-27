@@ -12,7 +12,7 @@ const HomeLayout = () => {
     <div>
       <Header />
 
-      <main className="max-w-5xl m-auto py-2 px-4">
+      <main className="max-w-5xl m-auto p-4">
         <Outlet />
       </main>
 
